@@ -4,8 +4,6 @@
   <img alt="HERA" src="https://raw.githubusercontent.com/brain-body-cognition/hera/main/docs/assets/logos/hera-lockup-light.svg" width="220">
 </picture>
 
-# Harmonised Eye-tracking & Reading Archive
-
 Eye-tracking research on reading encompasses many languages, writing systems, texts and experimental manipulations, yet its data are dispersed across individual studies and corpora. HERA (Harmonised Eye-tracking & Reading Archive) brings these resources together to support research drawing on evidence across laboratories and languages.
 
 HERA combines naturalistic reading corpora and controlled experiments, linking word-level reading behaviour and individual fixations to readers, texts, linguistic properties and experimental conditions. Researchers can investigate how word frequency, predictability and language proficiency shape reading, compare patterns across writing systems, and relate eye movements to learning and comprehension.
