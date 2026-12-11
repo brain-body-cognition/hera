@@ -1,0 +1,228 @@
+{
+  "adyghe_russian": [
+    "hera_source_5ur8d"
+  ],
+  "aoa_proofreading": [
+    "hera_source_aoa_proofreading"
+  ],
+  "birsc": [
+    "hera_source_tcrba"
+  ],
+  "bsc": [
+    "sl918_bsc"
+  ],
+  "bsc_font": [
+    "shu2011FontSizeModulates"
+  ],
+  "bscii": [
+    "sl918_bsc_ii"
+  ],
+  "cervino": [
+    "sl918_cervino"
+  ],
+  "chinese_reading": [
+    "sl918_chinese_reading"
+  ],
+  "colagaze": [
+    "sl918_colagaze"
+  ],
+  "complex_full": [
+    "hera_source_complex_full"
+  ],
+  "complex_targets": [
+    "hera_source_complex_targets"
+  ],
+  "content_retention": [
+    "hera_source_b6dr4"
+  ],
+  "copco": [
+    "sl918_copco2022",
+    "sl918_copco2023",
+    "sl918_copco2024"
+  ],
+  "cuentos": [
+    "sl918_cuentos"
+  ],
+  "derlex_targets": [
+    "hera_source_derlex_targets"
+  ],
+  "downstream_prediction": [
+    "hera_source_5rgck"
+  ],
+  "emrld": [
+    "hera_source_emrld"
+  ],
+  "emtec": [
+    "bolliger2025emtec"
+  ],
+  "etdd70": [
+    "dostalova2025ETDD70EyeTrackingDyslexia"
+  ],
+  "eyereadit": [
+    "hera_source_eyereadit"
+  ],
+  "eyesal_1": [
+    "hera_source_eyesal_1"
+  ],
+  "eyesal_2": [
+    "hera_source_eyesal_2"
+  ],
+  "eyesal_boundedness": [
+    "hera_source_eyesal_boundedness"
+  ],
+  "function_word_errors": [
+    "hera_source_function_word_errors"
+  ],
+  "gaze4hate": [
+    "sl918_gaze4hate"
+  ],
+  "geco": [
+    "cop2017geco"
+  ],
+  "geco_cn": [
+    "sui2023gecocn"
+  ],
+  "ggtg": [
+    "sl918_ggtg"
+  ],
+  "grammatical_retention": [
+    "hera_source_wuaqc"
+  ],
+  "hahn": [
+    "hera_source_hahn"
+  ],
+  "hkc": [
+    "wu2023hkc"
+  ],
+  "iitb_hgc": [
+    "sl918_iitb_hgc"
+  ],
+  "interead": [
+    "sl918_interead"
+  ],
+  "irony_adhd": [
+    "kyriacouIronyProcessingAdults2025"
+  ],
+  "jsc": [
+    "hera_source_jsc"
+  ],
+  "korinth": [
+    "hera_source_korinth"
+  ],
+  "meco_l1": [
+    "siegelman2022meco"
+  ],
+  "meco_l2": [
+    "kuperman2023meco",
+    "kuperman2025meco"
+  ],
+  "meco_mn": [
+    "sl918_meco_mongolian"
+  ],
+  "medical_skimming": [
+    "hera_source_64kcb"
+  ],
+  "mental_simulation": [
+    "mak2019mentalsimulation"
+  ],
+  "oasstetc": [
+    "sl918_oasst_etc"
+  ],
+  "onestop": [
+    "berzak2025onestop"
+  ],
+  "passage_reading": [
+    "sl918_passage_reading"
+  ],
+  "potec": [
+    "sl918_potec"
+  ],
+  "potsdam_allahabad": [
+    "Husain-Vasishth-Srinivasan-2014-hindi"
+  ],
+  "provo": [
+    "luke2018provo"
+  ],
+  "psc": [
+    "sl918_psc",
+    "sl918_psc_2006"
+  ],
+  "psc2": [
+    "sl918_psc2"
+  ],
+  "psr": [
+    "sl918_psr"
+  ],
+  "raccoons": [
+    "sl918_raccoons"
+  ],
+  "rastros": [
+    "sl918_rastros"
+  ],
+  "reading_brain_l1": [
+    "li2022readingbrainl1"
+  ],
+  "reading_brain_l2": [
+    "li2021readingbrainl2"
+  ],
+  "rsc": [
+    "sl918_rsc"
+  ],
+  "sbsat": [
+    "ahn2020sbsat"
+  ],
+  "skim_reading": [
+    "hera_source_a79ep"
+  ],
+  "spacing": [
+    "hera_source_spacing"
+  ],
+  "speed_accuracy": [
+    "hera_source_speed_accuracy"
+  ],
+  "srl": [
+    "hera_source_srl"
+  ],
+  "teco": [
+    "nahatame2024teco"
+  ],
+  "time_pressure": [
+    "hera_source_time_pressure"
+  ],
+  "toa_1": [
+    "hera_source_toa_1"
+  ],
+  "toa_2": [
+    "hera_source_toa_2"
+  ],
+  "toa_3": [
+    "hera_source_toa_3"
+  ],
+  "toa_4": [
+    "hera_source_toa_4"
+  ],
+  "turead": [
+    "sl918_turead"
+  ],
+  "turead_adhd": [
+    "hera_source_turead_adhd"
+  ],
+  "tuzcu": [
+    "hera_source_tuzcu"
+  ],
+  "ucl": [
+    "frank2013ucl"
+  ],
+  "wang2025_cs": [
+    "wang2025codeswitching"
+  ],
+  "zh_bidirectional": [
+    "hera_source_jyn8s"
+  ],
+  "zuco1": [
+    "sl918_zuco_1"
+  ],
+  "zuco2": [
+    "sl918_zuco2"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "records": {
+    "adyghe_russian": {
+      "source_project_url": "https://osf.io/5ur8d/",
+      "source_evidence_url": "https://api.osf.io/v2/nodes/5ur8d/",
+      "project_public": true,
+      "project_licence": null,
+      "publication_doi": "10.3389/fpsyg.2023.1212701",
+      "publication_url": "https://doi.org/10.3389/fpsyg.2023.1212701",
+      "publication_licence": "CC-BY-4.0",
+      "explicit_association": true,
+      "contrary_terms_known": false,
+      "decision": "inferred_CC-BY-4.0",
+      "checked_date": "2026-12-11",
+      "evidence": "reports/reviews/osf-licence-evidence-2026-12-11.md"
+    },
+    "content_retention": {
+      "source_project_url": "https://osf.io/b6dr4/",
+      "source_evidence_url": "https://api.osf.io/v2/nodes/b6dr4/",
+      "project_public": true,
+      "project_licence": null,
+      "publication_doi": "10.3389/fpsyg.2025.1610120",
+      "publication_url": "https://doi.org/10.3389/fpsyg.2025.1610120",
+      "publication_licence": "CC-BY-4.0",
+      "explicit_association": true,
+      "contrary_terms_known": false,
+      "decision": "inferred_CC-BY-4.0",
+      "checked_date": "2026-12-11",
+      "evidence": "reports/reviews/osf-licence-evidence-2026-12-11.md"
+    },
+    "downstream_prediction": {
+      "source_project_url": "https://osf.io/5rgck/",
+      "source_evidence_url": "https://api.osf.io/v2/nodes/5rgck/",
+      "project_public": true,
+      "project_licence": null,
+      "publication_doi": "10.1177/17470218231223858",
+      "publication_url": "https://doi.org/10.1177/17470218231223858",
+      "publication_licence": "CC-BY-4.0",
+      "explicit_association": true,
+      "contrary_terms_known": false,
+      "decision": "inferred_CC-BY-4.0",
+      "checked_date": "2026-12-11",
+      "evidence": "reports/reviews/osf-licence-evidence-2026-12-11.md"
+    }
+  }
+}

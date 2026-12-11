@@ -1,0 +1,59 @@
+variable_id,full_name,family,unit,source_table,field
+reading_events.ffd,First-fixation duration,First-pass timing,ms,reading_events,ffd
+reading_events.ffd_entry,First-entry fixation duration,First-pass timing,ms,reading_events,ffd_entry
+reading_events.gd,Gaze duration,First-pass timing,ms,reading_events,gd
+reading_events.gd_entry,First-entry gaze duration,First-pass timing,ms,reading_events,gd_entry
+reading_events.gpd,Go-past duration,First-pass timing,ms,reading_events,gpd
+reading_events.gpd_entry,First-entry go-past duration,First-pass timing,ms,reading_events,gpd_entry
+reading_events.trt,Total reading time,Whole-word reading,ms,reading_events,trt
+reading_events.first_run_nfix,First-pass fixation count,Fixation counts and revisits,fixations,reading_events,first_run_nfix
+reading_events.first_run_nfix_entry,First-entry fixation count,Fixation counts and revisits,fixations,reading_events,first_run_nfix_entry
+reading_events.nfix,Total fixation count,Fixation counts and revisits,fixations,reading_events,nfix
+reading_events.skip,First-pass skipping indicator,Fixation counts and revisits,0/1,reading_events,skip
+reading_events.reg_in,Regression-in indicator,Regressions,0/1,reading_events,reg_in
+reading_events.reg_out,Regression-out indicator,Regressions,0/1,reading_events,reg_out
+reading_events.cloze,Cloze probability,Lexical predictors,proportion,reading_events,cloze
+reading_events.surprisal,Word surprisal,Lexical predictors,source units,reading_events,surprisal
+token_spatial_pupil.landing_pos_rel,Relative first-landing position,Spatial targeting,source landing unit,token_spatial_pupil,landing_pos_rel
+token_spatial_pupil.first_fix_x,First-fixation horizontal coordinate,Spatial targeting,source coordinates,token_spatial_pupil,first_fix_x
+token_spatial_pupil.first_fix_y,First-fixation vertical coordinate,Spatial targeting,source coordinates,token_spatial_pupil,first_fix_y
+token_spatial_pupil.saccade_amp_in,Incoming saccade amplitude,Spatial targeting,source saccade unit,token_spatial_pupil,saccade_amp_in
+token_spatial_pupil.saccade_amp_out,Outgoing saccade amplitude,Spatial targeting,source saccade unit,token_spatial_pupil,saccade_amp_out
+token_spatial_pupil.launch_site,Saccade launch site,Spatial targeting,source unit,token_spatial_pupil,launch_site
+token_spatial_pupil.second_pass_dur,Second-pass duration,Whole-word reading,ms,token_spatial_pupil,second_pass_dur
+token_spatial_pupil.pupil_mean,Mean pupil size,Pupil measurements,source pupil unit,token_spatial_pupil,pupil_mean
+token_spatial_pupil.pupil_first_pass,First-pass pupil size,Pupil measurements,source pupil unit,token_spatial_pupil,pupil_first_pass
+token_spatial_pupil.pupil_z,Standardised pupil size,Pupil measurements,z score,token_spatial_pupil,pupil_z
+token_spatial_pupil.pupil_xy_resid,Spatially adjusted pupil residual,Pupil measurements,source pupil unit,token_spatial_pupil,pupil_xy_resid
+fixation_events.duration_ms,Individual fixation/event duration,Native fixation/event data,ms,fixation_events,duration_ms
+fixation_events.dur,Native fixation duration,Native fixation/event data,source duration units,fixation_events,dur
+fixation_events.first_fixation_ms,First-fixation duration at native grain,Native fixation/event data,ms,fixation_events,first_fixation_ms
+fixation_events.first_run_dwell_ms,First-pass dwell time at native grain,Native fixation/event data,ms,fixation_events,first_run_dwell_ms
+fixation_events.total_dwell_ms,Total dwell time at native grain,Native fixation/event data,ms,fixation_events,total_dwell_ms
+fixation_events.regression_path_ms,Regression-path time at native grain,Native fixation/event data,ms,fixation_events,regression_path_ms
+fixation_events.regression_in,Regression-in indicator at native grain,Native fixation/event data,0/1,fixation_events,regression_in
+fixation_events.regression_out,Regression-out indicator at native grain,Native fixation/event data,0/1,fixation_events,regression_out
+fixation_events.first_run_fixations,First-pass fixation count at native grain,Native fixation/event data,fixations,fixation_events,first_run_fixations
+fixation_events.total_fixations,Total fixation count at native grain,Native fixation/event data,fixations,fixation_events,total_fixations
+fixation_events.skip_first_pass,First-pass skipping at native grain,Native fixation/event data,0/1,fixation_events,skip_first_pass
+fixation_events.sacc_amp_in,Incoming saccade amplitude at native grain,Native fixation/event data,source units,fixation_events,sacc_amp_in
+fixation_events.landing_pos_rel,Relative landing at native grain,Native fixation/event data,source units,fixation_events,landing_pos_rel
+fixation_events.x_px,Fixation horizontal coordinate,Native fixation/event data,pixels,fixation_events,x_px
+fixation_events.y_px,Fixation vertical coordinate,Native fixation/event data,pixels,fixation_events,y_px
+fixation_events.pupil_mean_fix,Mean pupil size per native fixation,Native fixation/event data,source pupil units,fixation_events,pupil_mean_fix
+fixation_events.pupil_native,Native pupil measurement,Native fixation/event data,source pupil units,fixation_events,pupil_native
+fixation_events.pupil_left_mm,Left-eye pupil diameter,Native fixation/event data,mm,fixation_events,pupil_left_mm
+fixation_events.pupil_right_mm,Right-eye pupil diameter,Native fixation/event data,mm,fixation_events,pupil_right_mm
+outcomes.value,"Numeric task, comprehension or learning outcome",Assessments and outcomes,source units,outcomes,value
+assessments.score,Assessment or participant test score,Assessments and outcomes,source units,assessments,score
+text_tokens.word_len,Annotated token length,Lexical and text annotations,characters,text_tokens,word_len
+text_tokens.word_zipf,Token lexical frequency,Lexical and text annotations,Zipf,text_tokens,word_zipf
+text_tokens.upos,Universal part-of-speech tag,Lexical and text annotations,category,text_tokens,upos
+text_tokens.lemma_key,Lemmatised word form,Lexical and text annotations,word,text_tokens,lemma_key
+text_tokens.surprisal_doc,Document-context word surprisal,Lexical and text annotations,model units,text_tokens,surprisal_doc
+text_tokens.surprisal_sent,Sentence-context word surprisal,Lexical and text annotations,model units,text_tokens,surprisal_sent
+text_tokens.surprisal_w5,Five-word-context word surprisal,Lexical and text annotations,model units,text_tokens,surprisal_w5
+token_lm_features.value,Lexical language-model feature value,Lexical and text annotations,feature-specific,token_lm_features,value
+word_complexity.perimetric_complexity,Perimetric letterform complexity,Lexical and text annotations,complexity index,word_complexity,perimetric_complexity
+word_complexity.ink_area_px,Rendered ink area,Lexical and text annotations,pixels,word_complexity,ink_area_px
+observation_features.numeric_value,Numeric source-observation feature,Lexical and text annotations,feature-specific,observation_features,numeric_value

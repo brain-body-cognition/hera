@@ -1,0 +1,69 @@
+study_id,family_id,study_label,reported_total_n,reported_total_scope,evidence_path,evidence_locator,source_arithmetic_status
+S-ADYGHE-RUSSIAN,F-ADYGHE,adyghe_russian,65,tested (50 analysed after excluding 15 Kabardian speakers),sources/papers/md/zdorova2023_adyghe_russian.md,"Participants; md L215-219, L607-608",not_evaluated_or_not_additive
+S-AOA-PROOFREADING,F-AOA,aoa_proofreading,72,eye-tracking experiment sample,sources/papers/md/aoa_proofreading_martell2025_dissertation.md,Experiment 1 Participants (md L1710-1718),not_evaluated_or_not_additive
+S-BIRSC,F-RSC,BiRSC heritage speakers and L2 learners (New York),75,retained: 48 heritage speakers + 27 L2 learners (77 initially participating: 50 + 27),sources/papers/md/parshina2021_birsc.md,3.1 Participants (L576),not_evaluated_or_not_additive
+S-BSC,F-BSC,bsc,60,"eye-tracking sample (first 30 previously reported by Yan et al., 2010)",sources/papers/md/bsc.md,Eye-tracking data > Participants (L138),not_evaluated_or_not_additive
+S-BSC-FONT,F-BSC,bsc_font,48,experiment sample,sources/papers/md/shu2011_bsc_font.md,Method/Subjects (L243),not_evaluated_or_not_additive
+S-BSCII,F-BSC,bscii,60,paper sample; release holds 70 reader IDs (HERA-E0004),sources/papers/md/bscii.md,Participants (L89-91),not_evaluated_or_not_additive
+S-CERVINO,F-CERVINO,cervino,207,retained (244 recruited),sources/papers/md/cervino.md,3.2 Participants (L89); Table 2,not_evaluated_or_not_additive
+S-CHN57,F-CHN57,"Chinese Eye-Movement Database (Zhang et al., 2022)",1718,participants across 57 experiments,sources/papers/md/chinese_reading.md,L50,not_evaluated_or_not_additive
+S-COLAGAZE,F-COLAGAZE,colagaze,42,final dataset,sources/papers/md/colagaze_bondar2025_etra.md,3.2 Participants,not_evaluated_or_not_additive
+S-CONTENT-RETENTION,F-BORDAG-OPITZ,content_retention,128,64 L1 + 64 L2 German readers,sources/papers/md/bordag2025_content_retention.md,3.1 Participants (L541),not_evaluated_or_not_additive
+S-COPCO,F-COPCO,CopCo extended corpus,57,25 L1 + 13 L2 + 19 dyslexic readers,sources/papers/md/reich2024_copco_l2_lrec_0f74c68a.md,Table 1,not_evaluated_or_not_additive
+S-CUENTOS,F-CUENTOS,"Cuentos (Travi et al., 2026)",113,76 short-story + 37 long-story readers,sources/papers/md/cuentos.md,L75,not_evaluated_or_not_additive
+S-DOWNSTREAM,F-DOWNSTREAM,Wong et al. (2024) Experiments 1-3,177,analysed,sources/papers/md/wong2024_downstream_prediction.md,"L84, L284, L452",not_evaluated_or_not_additive
+S-EMRLD,F-EMRLD,emrld,206,initial cohort (190 in eye-movement analyses); collection ongoing,sources/papers/pdf/emrld.pdf,Poster L1/L2 Participants panels,not_evaluated_or_not_additive
+S-EMTEC,F-EMTEC,emtec,107,retained (119 tested),sources/papers/md/emtec.md,Participants (L607),not_evaluated_or_not_additive
+S-ETDD70,F-ETDD70,etdd70,70,35 dyslexic + 35 non-dyslexic pupils,sources/papers/readme/etdd70_zenodo_record_17513247.txt,"PARTICIPANTS section, lines 16-18",not_evaluated_or_not_additive
+S-EYEREADIT,F-EYEREADIT,eyereadit,174,analysed: 141 children (Grades 3-6) + 33 adults (195 enrolled),sources/papers/md/eyereadit.md,"Method > Developing readers; Skilled readers (L73, L84)",not_evaluated_or_not_additive
+S-EYESAL-138,F-EYESAL,EyeSal Experiments 1-2,138,L1 Dutch participants,sources/papers/md/eyesal_2_dataverse_00_README_EYESAL_Exp2.md,L30,not_evaluated_or_not_additive
+S-EYESAL-BOUND,F-EYESAL,EyeSal boundedness experiment,126,full sample,sources/papers/md/eyesal_boundedness.md,4.1 Participants (L113),not_evaluated_or_not_additive
+S-FUNCTION-WORD-ERRORS,F-FWE,function_word_errors,90,included subjects (OSF notes),sources/papers/readme/function_word_errors_osf_readme.txt,"combined_data.csv notes, line 33",not_evaluated_or_not_additive
+S-GAZE4HATE,F-GAZE4HATE,gaze4hate,43,experiment sample,sources/papers/md/gaze4hate.md,3.2 Participants (L110),not_evaluated_or_not_additive
+S-GECO,F-GECO,geco,33,19 Dutch-English bilinguals + 14 English monolinguals,sources/papers/md/geco.md,Participants (L121),not_evaluated_or_not_additive
+S-GECO-CN,F-GECO,geco_cn,30,retained (32 tested),sources/papers/md/geco_cn.md,Participants (L173),not_evaluated_or_not_additive
+S-GGTG,F-GGTG,ggtg,24,12 L1 + 12 L2 English,sources/papers/md/ggtg.md,4.2.1 Participants (L129),not_evaluated_or_not_additive
+S-GRAMRET,F-BORDAG-OPITZ,Bordag & Opitz (2025) tense and number experiments,127,same readers in both,data/raw/grammatical_retention/1_Read_Me_First.txt,Abstract,not_evaluated_or_not_additive
+S-HAHN,F-HAHN,hahn,22,took part (design text lists 10 Preview + 10 No Preview),sources/papers/md/hahn.md,6.1.1 Participants (L353); 6.1.3 Procedure (L371),not_evaluated_or_not_additive
+S-HKC,F-HKC,Hong Kong Corpus Experiments I-II,98,same readers in both,sources/papers/md/hkc.md,L101,not_evaluated_or_not_additive
+S-IITB-HGC,F-IITB,iitb_hgc,5,annotators,sources/papers/md/iitb_hgc.md,3.2 (L91),not_evaluated_or_not_additive
+S-INTEREAD,F-INTEREAD,interead,57,recorded (50 in authors' released analysis set),sources/papers/md/interead.md,3.1 Participants (L63),not_evaluated_or_not_additive
+S-IRONY-ADHD,F-IRONY-ADHD,irony_adhd,107,analysed: 52 ADHD + 55 TD (113 recruited),sources/papers/md/kyriacou2025_irony_adhd.md,Methods > Participants,not_evaluated_or_not_additive
+S-JSC,F-JSC,jsc,67,whole corpus (horizontal and vertical presentation),sources/papers/abstracts/jsc_pubmed_42983000.txt,PubMed abstract,not_evaluated_or_not_additive
+S-KORINTH,F-KORINTH,korinth,25,analysed: 12 feedback + 13 control (27 recruited),sources/papers/md/korinth_korinth2018_ssr.md,Participants (md L248-252),not_evaluated_or_not_additive
+S-MECO,F-MECO,"MECO core protocol, waves 1-2",,"L1: 580 + 654; L2: 543 + 660 (wave 2 paper states 1,204 combined)",sources/papers/md/meco_l1_wave2.md;sources/papers/md/meco_l2_wave2.md,Table 5; L168-171,conflict: L2 author combined 1204; author components 543+660=1203; both preserved
+S-MECO-MN,F-MECO,meco_mn,66,final dataset (68 tested),sources/papers/md/meco_mn.md,Participants (L57),not_evaluated_or_not_additive
+S-MEDSKIM,F-MEDSKIM,Soltan et al. (2025) Experiments 1-3,76,medical students,sources/papers/md/soltan2025_medical_skimming.md,L58,not_evaluated_or_not_additive
+S-MENTAL-SIMULATION,F-MENTAL-SIM,mental_simulation,102,retained (109 recruited),sources/papers/md/mak2019_mental_simulation.md,Participants (md L409-418),not_evaluated_or_not_additive
+S-MORPH,F-MORPH,"CompLex (Schmidtke et al., 2021) and DerLex (2024) Studies 1-7",440,study enrolments reported as participants,sources/papers/md/complex_targets.md,L42,not_evaluated_or_not_additive
+S-OASSTETC,F-OASSTETC,oasstetc,24,retained (26 took part),sources/papers/md/oasstetc.md,4.2 Participants (L112),not_evaluated_or_not_additive
+S-ONESTOP,F-ONESTOP,OneStop,360,303 Boston + 57 Haifa,sources/papers/md/onestop.md,L126,not_evaluated_or_not_additive
+S-PASSAGE-READING,F-PASSAGE,passage_reading,48,analysed (53 tested),sources/papers/md/passage_reading.md,Participants (L109),not_evaluated_or_not_additive
+S-POTEC,F-POTEC,potec,75,in corpus (76 recorded),sources/papers/md/potec.md,Participants (md L373-375),not_evaluated_or_not_additive
+S-POTSDAM-ALLAHABAD,F-POTSDAM-ALLAHABAD,potsdam_allahabad,30,experiment sample,sources/papers/md/husain2015_potsdam_allahabad.md,Participants (L163),not_evaluated_or_not_additive
+S-PROVO,F-PROVO,provo,84,eye-tracking sample (470 cloze participants are a separate norming sample),sources/papers/md/provo.md,Eye-tracking data > Participants (L107),not_evaluated_or_not_additive
+S-PSC,F-PSC,PSC I pooled 273-reader dataset,273,"single-fixation dataset (Heister et al., 2012)",sources/papers/md/heister2012_chapter_de162166.md,p.4 (L89); HERA-E0008,not_evaluated_or_not_additive
+S-PSC2,F-PSC,Laubrock & Kliegl (2015),63,32 oral + 31 silent,sources/papers/md/psc2.md,L99-111,not_evaluated_or_not_additive
+S-PSR,F-PSR,psr,60,eye-tracking sample (separate cloze samples),sources/papers/md/psr.md,Participants (L101),not_evaluated_or_not_additive
+S-RACCOONS,F-RACCOONS,raccoons,37,with eye-tracking data (43 tested),sources/papers/md/raccoons.md,2.2 Participants (L146),not_evaluated_or_not_additive
+S-RASTROS,F-RASTROS,rastros,37,public eye-tracking release (46 recorded),sources/papers/md/rastros.md,Content of eye-tracking data file (L318),not_evaluated_or_not_additive
+S-RBL2,F-READING-BRAIN,Reading Brain Project L2 adults,56,28 Hershey + 28 Beijing,sources/papers/md/reading_brain_l2.md,L13-14,not_evaluated_or_not_additive
+S-READING-BRAIN-L1,F-READING-BRAIN,reading_brain_l1,52,"released dataset (Hsu et al., 2019 analyse 51 of 62 recruited)",sources/papers/md/reading_brain_l1_methods.md,Participants; Hsu et al. 2019 md L719-731,not_evaluated_or_not_additive
+S-RSC,F-RSC,rsc,96,eye-tracking Group 3,sources/papers/md/rsc.md,Method > Participants (L113-115),not_evaluated_or_not_additive
+S-RSC-CHILD,F-RSC,"Child RSC (Korneev et al., 2017), Moscow second graders",37,children reported by Korneev et al. (2017) via Parshina et al.,sources/papers/md/parshina2021_birsc.md,2.1 RSC and its child version (L502-504); children_descriptive_stats.csv,not_evaluated_or_not_additive
+S-SBSAT,F-SBSAT,sbsat,95,undergraduate sample,sources/papers/md/sbsat_ahn2020_etra.md,SAT Reading Dataset,not_evaluated_or_not_additive
+S-SKIM,F-SKIM,"Wu et al. skim-reading Experiments 1, 2a, 2b",144,pooled larger dataset,data/raw/skim_reading/Experiment 1_Effects of word length/Larger dataset analyses/larger_dataset.csv,pp,not_evaluated_or_not_additive
+S-SPACING,F-SPACING,spacing,80,39 orthographic-choice + 41 spelling-test participants,sources/papers/md/spacing.md,Participants (L135),not_evaluated_or_not_additive
+S-SPEED-ACCURACY,F-SPEED-ACCURACY,speed_accuracy,46,recruited (42 analysed),sources/papers/md/speed_accuracy_schwalm2026_ssr.md,Participants (md L301-302),not_evaluated_or_not_additive
+S-SRL,F-SRL,srl,110,enrolled (84 complete recordings retained),sources/papers/md/srl.md,Exclusions and final dataset (L250),not_evaluated_or_not_additive
+S-TECO,F-TECO,teco,41,retained (51 tested),sources/papers/md/teco_nahatame2024_rmal.md,Participants,not_evaluated_or_not_additive
+S-TIME-PRESSURE,F-TIME-PRESSURE,time_pressure,28,eye-movement analysis sample (39 recruited; 32 comprehension),sources/papers/md/time_pressure.md,"Reporting Summary L668, L688",not_evaluated_or_not_additive
+S-TOA,F-TOA,Zou et al. (2023) TOA Experiments 1-4,162,distinct people across four experiments,sources/papers/md/toa_1.md,L153,not_evaluated_or_not_additive
+S-TUREAD,F-TUREAD,turead,196,included (215 tested),sources/papers/md/turead.md,Participants (L73),not_evaluated_or_not_additive
+S-TUREAD-ADHD,F-TUREAD,turead_adhd,52,21 ADHD + 31 TD children,sources/papers/readme/turead_adhd_osf_description.txt,"Description, line 6",not_evaluated_or_not_additive
+S-TUZCU,F-TUZCU,tuzcu,59,final sample (63 tested; HERA-E0065),sources/papers/md/tuzcu_tuzcu2023_msu_dissertation.md,PDF page 45,not_evaluated_or_not_additive
+S-UCL,F-UCL,ucl,43,eye-tracking sample (48 tested); SPR sample is separate and outside HERA,sources/papers/md/ucl.md,"md L77, L110",not_evaluated_or_not_additive
+S-WANG2025-CS,F-WANG-CS,wang2025_cs,80,40 high + 40 low L2 proficiency,sources/papers/md/wang2025_cs.md,Participants (L51-53),not_evaluated_or_not_additive
+S-ZH-BIDIRECTIONAL,F-MECO,zh_bidirectional,60,Education University of Hong Kong sample,sources/papers/md/pan2026_zh_bidirectional.md,Abstract (L23); Methods (L175-176),not_evaluated_or_not_additive
+S-ZUCO1,F-ZUCO,zuco1,12,all three tasks,sources/papers/md/zuco1.md,Participants (L68),not_evaluated_or_not_additive
+S-ZUCO2,F-ZUCO,zuco2,18,shared (19 recorded),sources/papers/md/zuco2.md,3.1 Participants (L132),not_evaluated_or_not_additive

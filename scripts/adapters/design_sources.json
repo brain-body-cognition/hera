@@ -1,0 +1,149 @@
+{
+  "tcrba": {
+    "corpus": "birsc",
+    "title": "BiRSC: eye-movement benchmarks in reading in Heritage Language",
+    "creators": [
+      "Parshina, O.",
+      "Laurinavichyute, A.",
+      "Sekerina, I. A."
+    ],
+    "apa_citation": "Parshina, O., Laurinavichyute, A., & Sekerina, I. A. (n.d.). BiRSC: eye-movement benchmarks in reading in Heritage Language [Data set]. Open Science Framework. https://osf.io/tcrba/",
+    "citation_status": "OSF_bibliographic_contributors;publication_date_unverified",
+    "source_url": "https://osf.io/tcrba/"
+  },
+  "5ur8d": {
+    "corpus": "adyghe_russian",
+    "title": "Eye movement corpora in Adyghe and Russian: an eye-tracking study of sentence reading in bilinguals",
+    "creators": [
+      "Zdorova, N."
+    ],
+    "apa_citation": "Zdorova, N. (n.d.). Eye movement corpora in Adyghe and Russian: an eye-tracking study of sentence reading in bilinguals [Data set]. Open Science Framework. https://osf.io/5ur8d/",
+    "citation_status": "OSF_bibliographic_contributors;publication_date_unverified",
+    "source_url": "https://osf.io/5ur8d/"
+  },
+  "gnvbu": {
+    "corpus": "larc",
+    "title": "Los Angeles Reading Corpus of Individual Differences.",
+    "creators": [
+      "Harris, J.",
+      "Rich, S."
+    ],
+    "apa_citation": "Harris, J. & Rich, S. (n.d.). Los Angeles Reading Corpus of Individual Differences. [Data set]. Open Science Framework. https://osf.io/gnvbu/",
+    "citation_status": "OSF_bibliographic_contributors;publication_date_unverified",
+    "source_url": "https://osf.io/gnvbu/"
+  },
+  "jyn8s": {
+    "corpus": "zh_bidirectional",
+    "title": "The Corpus of Bidirectional Reading of Traditional Chinese Text",
+    "creators": [
+      "Kuperman, V.",
+      "Pan, J.",
+      "Yan, M.",
+      "Tan, D."
+    ],
+    "apa_citation": "Kuperman, V., Pan, J., Yan, M., & Tan, D. (n.d.). The Corpus of Bidirectional Reading of Traditional Chinese Text [Data set]. Open Science Framework. https://osf.io/jyn8s/",
+    "citation_status": "OSF_bibliographic_contributors;publication_date_unverified",
+    "source_url": "https://osf.io/jyn8s/"
+  },
+  "jpbnz": {
+    "corpus": "complex_learning",
+    "title": "Orthographic Learning and Transfer of Complex Words: Insights from Eye-Tracking During Reading and Learning Tasks",
+    "creators": [
+      "Ginestet, E.",
+      "Shadbolt, J.",
+      "Tucker, R.",
+      "Bosse, M.",
+      "Deacon, H."
+    ],
+    "apa_citation": "Ginestet, E., Shadbolt, J., Tucker, R., Bosse, M., & Deacon, H. (n.d.). Orthographic Learning and Transfer of Complex Words: Insights from Eye-Tracking During Reading and Learning Tasks [Data set]. Open Science Framework. https://osf.io/jpbnz/",
+    "citation_status": "OSF_bibliographic_contributors;publication_date_unverified",
+    "source_url": "https://osf.io/jpbnz/"
+  },
+  "fa87h": {
+    "corpus": "orthographic_learning",
+    "title": "Orthographic learning of novel words in adults: Effects of exposure and visual attention on eye movements",
+    "creators": [
+      "Ginestet, E.",
+      "Diard, J.",
+      "valdois, s.",
+      "Bosse, M."
+    ],
+    "apa_citation": "Ginestet, E., Diard, J., valdois, s., & Bosse, M. (n.d.). Orthographic learning of novel words in adults: Effects of exposure and visual attention on eye movements [Data set]. Open Science Framework. https://osf.io/fa87h/",
+    "citation_status": "OSF_bibliographic_contributors;publication_date_unverified",
+    "source_url": "https://osf.io/fa87h/"
+  },
+  "wuaqc": {
+    "corpus": "grammatical_retention",
+    "title": "Retention of grammatical information by L1 and L2 readers: The role of form and meaning",
+    "creators": [
+      "Opitz, A."
+    ],
+    "apa_citation": "Opitz, A. (n.d.). Retention of grammatical information by L1 and L2 readers: The role of form and meaning [Data set]. Open Science Framework. https://osf.io/wuaqc/",
+    "citation_status": "OSF_bibliographic_contributors;publication_date_unverified",
+    "source_url": "https://osf.io/wuaqc/"
+  },
+  "b6dr4": {
+    "corpus": "content_retention",
+    "title": "Asymmetry in the Retention of Content and Surface Linguistic Information During Reading in L1 and L2",
+    "creators": [
+      "Opitz, A.",
+      "Bordag, D.",
+      "Berulava, H."
+    ],
+    "apa_citation": "Opitz, A., Bordag, D., & Berulava, H. (n.d.). Asymmetry in the Retention of Content and Surface Linguistic Information During Reading in L1 and L2 [Data set]. Open Science Framework. https://osf.io/b6dr4/",
+    "citation_status": "OSF_bibliographic_contributors;publication_date_unverified",
+    "source_url": "https://osf.io/b6dr4/"
+  },
+  "5rgck": {
+    "corpus": "downstream_prediction",
+    "title": "Looking for Immediate and Downstream Evidence of Lexical Prediction in Eye Movements during Reading",
+    "creators": [
+      "Wong, R.",
+      "Veldre, A.",
+      "Andrews, S."
+    ],
+    "apa_citation": "Wong, R., Veldre, A., & Andrews, S. (n.d.). Looking for Immediate and Downstream Evidence of Lexical Prediction in Eye Movements during Reading [Data set]. Open Science Framework. https://osf.io/5rgck/",
+    "citation_status": "OSF_bibliographic_contributors;publication_date_unverified",
+    "source_url": "https://osf.io/5rgck/"
+  },
+  "a79ep": {
+    "corpus": "skim_reading",
+    "title": "Lexical processing during skim-reading: Evidence from eye-movements and computational modelling",
+    "creators": [
+      "Wu, S. H.",
+      "Warrington, K. L.",
+      "White, S. J."
+    ],
+    "apa_citation": "Wu, S. H., Warrington, K. L., & White, S. J. (n.d.). Lexical processing during skim-reading: Evidence from eye-movements and computational modelling [Data set]. Open Science Framework. https://osf.io/a79ep/",
+    "citation_status": "OSF_bibliographic_contributors;publication_date_unverified",
+    "source_url": "https://osf.io/a79ep/"
+  },
+  "64kcb": {
+    "corpus": "medical_skimming",
+    "title": "Reading and skimming clinical information: Insights from experiments examining medical students’ eye movement behaviour",
+    "creators": [
+      "Soltan, M. A.",
+      "Warrington, K. L.",
+      "McGowan, V. A.",
+      "Moffatt, S. E.",
+      "Paterson, K.",
+      "White, S. J."
+    ],
+    "apa_citation": "Soltan, M. A., Warrington, K. L., McGowan, V. A., Moffatt, S. E., Paterson, K., & White, S. J. (n.d.). Reading and skimming clinical information: Insights from experiments examining medical students’ eye movement behaviour [Data set]. Open Science Framework. https://osf.io/64kcb/",
+    "citation_status": "OSF_bibliographic_contributors;publication_date_unverified",
+    "source_url": "https://osf.io/64kcb/"
+  },
+  "ahgwd": {
+    "corpus": "mindless_reading",
+    "title": "Supplemental materials for: Mental effort during mindless reading? Pupil fluctuations indicate internal processing during levels of inattention",
+    "creators": [
+      "Schad, D.",
+      "Nuthmann, A.",
+      "Rösler, F.",
+      "Engbert, R."
+    ],
+    "apa_citation": "Schad, D., Nuthmann, A., Rösler, F., & Engbert, R. (n.d.). Supplemental materials for: Mental effort during mindless reading? Pupil fluctuations indicate internal processing during levels of inattention [Data set]. Open Science Framework. https://osf.io/ahgwd/",
+    "citation_status": "OSF_bibliographic_contributors;publication_date_unverified",
+    "source_url": "https://osf.io/ahgwd/"
+  }
+}

@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hera-reading"
+version = "0.4.0"
+description = "Source ingestion and verified download for the HERA reading and eye-tracking archive"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.11"
+dependencies = [
+    "harmonised-research-data[remote]==0.3.0",
+    "duckdb>=1.2.0",
+    "numpy>=1.26.0",
+    "pandas>=2.2.0",
+    "polars>=1.20.0",
+    "pyarrow>=18.0.0",
+    "opencc-python-reimplemented>=0.1.7",
+    "openpyxl>=3.1.5",
+]
+
+[project.optional-dependencies]
+analysis = ["statsmodels>=0.14.4"]
+
+[project.scripts]
+hera-download = "scripts.download_hard:main"
+hera-ingest = "scripts.ingest_hard:main"
+
+[tool.setuptools.packages.find]
+include = ["scripts*", "reproducibility*", "analyses*", "sources*"]
+namespaces = true
+
+[tool.setuptools.package-data]
+"*" = ["*.csv", "*.json"]

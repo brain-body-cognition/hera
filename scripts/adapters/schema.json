@@ -1,0 +1,606 @@
+{
+  "schema_version": 1,
+  "contract": "hera-observation-tables-v0.3.0",
+  "source": "Versioned column and storage-type contract; no measurement values",
+  "tables": {
+    "reading_events": [
+      {
+        "name": "event_id",
+        "dtype": "Int64"
+      },
+      {
+        "name": "corpus",
+        "dtype": "String"
+      },
+      {
+        "name": "wave",
+        "dtype": "Int8"
+      },
+      {
+        "name": "site",
+        "dtype": "String"
+      },
+      {
+        "name": "subj",
+        "dtype": "String"
+      },
+      {
+        "name": "reader_l1",
+        "dtype": "String"
+      },
+      {
+        "name": "text_lang",
+        "dtype": "String"
+      },
+      {
+        "name": "lang_status",
+        "dtype": "String"
+      },
+      {
+        "name": "doc_id",
+        "dtype": "String"
+      },
+      {
+        "name": "text_id",
+        "dtype": "String"
+      },
+      {
+        "name": "trial_id",
+        "dtype": "String"
+      },
+      {
+        "name": "source_text_id",
+        "dtype": "String"
+      },
+      {
+        "name": "word_pos",
+        "dtype": "Int64"
+      },
+      {
+        "name": "source_word_pos",
+        "dtype": "Int64"
+      },
+      {
+        "name": "word",
+        "dtype": "String"
+      },
+      {
+        "name": "word_key",
+        "dtype": "String"
+      },
+      {
+        "name": "rep_index",
+        "dtype": "Int32"
+      },
+      {
+        "name": "ffd",
+        "dtype": "Float32"
+      },
+      {
+        "name": "gd",
+        "dtype": "Float32"
+      },
+      {
+        "name": "ffd_entry",
+        "dtype": "Float32"
+      },
+      {
+        "name": "gpd_entry",
+        "dtype": "Float32"
+      },
+      {
+        "name": "nfix",
+        "dtype": "Float32"
+      },
+      {
+        "name": "skip",
+        "dtype": "Float32"
+      },
+      {
+        "name": "reg_in",
+        "dtype": "Float32"
+      },
+      {
+        "name": "reg_out",
+        "dtype": "Float32"
+      },
+      {
+        "name": "ffd_lt80",
+        "dtype": "Int8"
+      },
+      {
+        "name": "reread",
+        "dtype": "Int8"
+      },
+      {
+        "name": "practice",
+        "dtype": "Int8"
+      },
+      {
+        "name": "goal",
+        "dtype": "String"
+      },
+      {
+        "name": "difficulty",
+        "dtype": "String"
+      },
+      {
+        "name": "condition",
+        "dtype": "String"
+      },
+      {
+        "name": "cloze",
+        "dtype": "Float32"
+      },
+      {
+        "name": "surprisal",
+        "dtype": "Float32"
+      },
+      {
+        "name": "observation_grain",
+        "dtype": "String"
+      },
+      {
+        "name": "coordinate_kind",
+        "dtype": "String"
+      },
+      {
+        "name": "source_id",
+        "dtype": "String"
+      },
+      {
+        "name": "source_row",
+        "dtype": "Int64"
+      },
+      {
+        "name": "design_id",
+        "dtype": "String"
+      },
+      {
+        "name": "author_excluded",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "phase",
+        "dtype": "String"
+      },
+      {
+        "name": "session_id",
+        "dtype": "String"
+      },
+      {
+        "name": "reconstruction_mapping_status",
+        "dtype": "String"
+      },
+      {
+        "name": "author_relevance_ratio",
+        "dtype": "Float32"
+      },
+      {
+        "name": "first_run_nfix_entry",
+        "dtype": "Float32"
+      },
+      {
+        "name": "first_run_nfix",
+        "dtype": "Float32"
+      },
+      {
+        "name": "gpd",
+        "dtype": "Float32"
+      },
+      {
+        "name": "gd_entry",
+        "dtype": "Float32"
+      },
+      {
+        "name": "trt",
+        "dtype": "Float32"
+      },
+      {
+        "name": "quality_flags",
+        "dtype": "String"
+      }
+    ],
+    "fixation_events": [
+      {
+        "name": "observation_id",
+        "dtype": "String"
+      },
+      {
+        "name": "study_id",
+        "dtype": "String"
+      },
+      {
+        "name": "participant_id",
+        "dtype": "String"
+      },
+      {
+        "name": "design_id",
+        "dtype": "String"
+      },
+      {
+        "name": "source_id",
+        "dtype": "String"
+      },
+      {
+        "name": "observation_type",
+        "dtype": "String"
+      },
+      {
+        "name": "source_unit_id",
+        "dtype": "String"
+      },
+      {
+        "name": "word",
+        "dtype": "String"
+      },
+      {
+        "name": "text_id",
+        "dtype": "String"
+      },
+      {
+        "name": "condition",
+        "dtype": "String"
+      },
+      {
+        "name": "clock",
+        "dtype": "String"
+      },
+      {
+        "name": "pupil_unit",
+        "dtype": "String"
+      },
+      {
+        "name": "quality_flags",
+        "dtype": "String"
+      },
+      {
+        "name": "eye",
+        "dtype": "String"
+      },
+      {
+        "name": "first_fixation_ms",
+        "dtype": "Float32"
+      },
+      {
+        "name": "first_run_dwell_ms",
+        "dtype": "Float32"
+      },
+      {
+        "name": "regression_path_ms",
+        "dtype": "Float32"
+      },
+      {
+        "name": "total_dwell_ms",
+        "dtype": "Float32"
+      },
+      {
+        "name": "first_run_fixations",
+        "dtype": "Float32"
+      },
+      {
+        "name": "total_fixations",
+        "dtype": "Float32"
+      },
+      {
+        "name": "skip_first_pass",
+        "dtype": "Float32"
+      },
+      {
+        "name": "regression_in",
+        "dtype": "Float32"
+      },
+      {
+        "name": "regression_out",
+        "dtype": "Float32"
+      },
+      {
+        "name": "duration_ms",
+        "dtype": "Float32"
+      },
+      {
+        "name": "start_ms",
+        "dtype": "Float32"
+      },
+      {
+        "name": "end_ms",
+        "dtype": "Float32"
+      },
+      {
+        "name": "x_px",
+        "dtype": "Float32"
+      },
+      {
+        "name": "y_px",
+        "dtype": "Float32"
+      },
+      {
+        "name": "pupil_left_mm",
+        "dtype": "Float32"
+      },
+      {
+        "name": "pupil_right_mm",
+        "dtype": "Float32"
+      },
+      {
+        "name": "pupil_native",
+        "dtype": "Float32"
+      },
+      {
+        "name": "trial_start_ms",
+        "dtype": "Float32"
+      },
+      {
+        "name": "x_left_px",
+        "dtype": "Float32"
+      },
+      {
+        "name": "y_left_px",
+        "dtype": "Float32"
+      },
+      {
+        "name": "x_right_px",
+        "dtype": "Float32"
+      },
+      {
+        "name": "y_right_px",
+        "dtype": "Float32"
+      },
+      {
+        "name": "tracking_ratio_percent",
+        "dtype": "Float32"
+      },
+      {
+        "name": "source_row",
+        "dtype": "Int64"
+      },
+      {
+        "name": "word_position",
+        "dtype": "Int64"
+      },
+      {
+        "name": "sequence_index",
+        "dtype": "Int64"
+      },
+      {
+        "name": "author_excluded",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "practice",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "corpus",
+        "dtype": "String"
+      },
+      {
+        "name": "subj",
+        "dtype": "String"
+      },
+      {
+        "name": "trial_id",
+        "dtype": "String"
+      },
+      {
+        "name": "doc_id",
+        "dtype": "String"
+      },
+      {
+        "name": "word_pos",
+        "dtype": "Int64"
+      },
+      {
+        "name": "source_observation_id",
+        "dtype": "String"
+      },
+      {
+        "name": "observation_grain",
+        "dtype": "String"
+      },
+      {
+        "name": "source_trial_id",
+        "dtype": "String"
+      },
+      {
+        "name": "display_occurrence",
+        "dtype": "String"
+      },
+      {
+        "name": "fix_index",
+        "dtype": "Int64"
+      },
+      {
+        "name": "dur",
+        "dtype": "Float32"
+      },
+      {
+        "name": "region_label",
+        "dtype": "String"
+      },
+      {
+        "name": "page_index",
+        "dtype": "Int32"
+      },
+      {
+        "name": "pupil_mean_fix",
+        "dtype": "Float32"
+      },
+      {
+        "name": "sacc_amp_in",
+        "dtype": "Float32"
+      },
+      {
+        "name": "blink_before",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "t_start",
+        "dtype": "Float32"
+      },
+      {
+        "name": "t_end",
+        "dtype": "Float32"
+      },
+      {
+        "name": "clock_unit",
+        "dtype": "String"
+      },
+      {
+        "name": "clock_origin",
+        "dtype": "String"
+      },
+      {
+        "name": "is_off_word",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "dur_lt80",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "detector",
+        "dtype": "String"
+      },
+      {
+        "name": "detector_params",
+        "dtype": "String"
+      },
+      {
+        "name": "source_flag",
+        "dtype": "String"
+      },
+      {
+        "name": "launch_word_pos",
+        "dtype": "Int32"
+      },
+      {
+        "name": "region_kind",
+        "dtype": "String"
+      },
+      {
+        "name": "s_read",
+        "dtype": "Float32"
+      },
+      {
+        "name": "l_read",
+        "dtype": "Float32"
+      },
+      {
+        "name": "line_index",
+        "dtype": "Int32"
+      },
+      {
+        "name": "char_index",
+        "dtype": "Int32"
+      },
+      {
+        "name": "launch_site",
+        "dtype": "Float32"
+      },
+      {
+        "name": "landing_char",
+        "dtype": "Float32"
+      },
+      {
+        "name": "landing_pos_rel",
+        "dtype": "Float32"
+      },
+      {
+        "name": "blink_after",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "gap_before_ms",
+        "dtype": "Float32"
+      },
+      {
+        "name": "track_loss",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "pupil_n_samples",
+        "dtype": "Int64"
+      },
+      {
+        "name": "pupil_valid_share",
+        "dtype": "Float32"
+      },
+      {
+        "name": "excluded_reason",
+        "dtype": "String"
+      },
+      {
+        "name": "sacc_dir",
+        "dtype": "String"
+      },
+      {
+        "name": "recording",
+        "dtype": "String"
+      },
+      {
+        "name": "block",
+        "dtype": "Int64"
+      },
+      {
+        "name": "event_id",
+        "dtype": "Int64"
+      },
+      {
+        "name": "interval_convention",
+        "dtype": "String"
+      },
+      {
+        "name": "first_sample_index",
+        "dtype": "Int64"
+      },
+      {
+        "name": "last_sample_index",
+        "dtype": "Int64"
+      },
+      {
+        "name": "alignment_status",
+        "dtype": "String"
+      },
+      {
+        "name": "source_report_fixation_id",
+        "dtype": "Int32"
+      },
+      {
+        "name": "verified_sequence",
+        "dtype": {
+          "struct": [
+            {
+              "name": "text_lang",
+              "dtype": "String"
+            },
+            {
+              "name": "native_trial_id",
+              "dtype": "String"
+            },
+            {
+              "name": "source_slot",
+              "dtype": "String"
+            },
+            {
+              "name": "within_word_index",
+              "dtype": "Int64"
+            },
+            {
+              "name": "sequence_index",
+              "dtype": "Int64"
+            },
+            {
+              "name": "completeness_basis",
+              "dtype": "String"
+            },
+            {
+              "name": "coverage_scope",
+              "dtype": "String"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

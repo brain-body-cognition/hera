@@ -1,0 +1,3538 @@
+[
+  {
+    "author": [
+      {
+        "family": "Lindsay",
+        "given": "Shane"
+      }
+    ],
+    "id": "hera2026archive",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "title": "Harmonised Eye-tracking & Reading Archive (HERA)",
+    "type": "dataset",
+    "URL": "https://github.com/brain-body-cognition/hera"
+  },
+  {
+    "DOI": "10.3389/fpsyg.2023.1212701",
+    "author": [
+      {
+        "family": "Zdorova",
+        "given": "Nina"
+      },
+      {
+        "family": "Parshina",
+        "given": "Olga"
+      },
+      {
+        "family": "Ogly",
+        "given": "Bela"
+      },
+      {
+        "family": "Bagirokova",
+        "given": "Irina"
+      },
+      {
+        "family": "Krasikova",
+        "given": "Ekaterina"
+      },
+      {
+        "family": "Ziubanova",
+        "given": "Anastasiia"
+      },
+      {
+        "family": "Unarokova",
+        "given": "Shamset"
+      },
+      {
+        "family": "Makerova",
+        "given": "Susanna"
+      },
+      {
+        "family": "Dragoy",
+        "given": "Olga"
+      }
+    ],
+    "container-title": "Frontiers in Psychology",
+    "id": "hera_source_5ur8d",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "page": "1212701",
+    "title": "Eye movement corpora in Adyghe and Russian: An eye-tracking study of sentence reading in bilinguals",
+    "title-short": "Eye movement corpora in Adyghe and Russian",
+    "type": "article-journal",
+    "volume": "14"
+  },
+  {
+    "URL": "https://scholarsarchive.library.albany.edu/etd/345/",
+    "author": [
+      {
+        "family": "Martell",
+        "given": "Madison L."
+      }
+    ],
+    "genre": "PhD thesis",
+    "id": "hera_source_aoa_proofreading",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "note": "Doctoral dissertation. Source dataset: https://osf.io/8gznv/.",
+    "publisher": "State University of New York at Albany",
+    "title": "Age-of-acquisition (AoA) effects reflect an orthographic processing advantage for early-acquired words",
+    "type": "thesis"
+  },
+  {
+    "DOI": "10.1017/S136672892000019X",
+    "author": [
+      {
+        "family": "Parshina",
+        "given": "Olga"
+      },
+      {
+        "family": "Laurinavichyute",
+        "given": "Anna K."
+      },
+      {
+        "family": "Sekerina",
+        "given": "Irina A."
+      }
+    ],
+    "container-title": "Bilingualism: Language and Cognition",
+    "id": "hera_source_tcrba",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "page": "69-82",
+    "title": "Eye-movement benchmarks in heritage language reading",
+    "type": "article-journal",
+    "volume": "24"
+  },
+  {
+    "DOI": "10.3758/s13428-021-01730-2",
+    "URL": "https://doi.org/10.3758/s13428-021-01730-2",
+    "author": [
+      {
+        "family": "Pan",
+        "given": "Jinger"
+      },
+      {
+        "family": "Yan",
+        "given": "Ming"
+      },
+      {
+        "family": "Richter",
+        "given": "Eike M."
+      },
+      {
+        "family": "Shu",
+        "given": "Hua"
+      },
+      {
+        "family": "Kliegl",
+        "given": "Reinhold"
+      }
+    ],
+    "container-title": "Behavior Research Methods",
+    "id": "sl918_bsc",
+    "issue": "4",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "page": "1989-2000",
+    "title": "The Beijing Sentence Corpus: A Chinese sentence corpus with eye movement data and predictability norms",
+    "type": "article-journal",
+    "volume": "54"
+  },
+  {
+    "DOI": "10.3758/s13414-010-0029-y",
+    "ISSN": "1943-393X",
+    "accessed": {
+      "date-parts": [
+        [
+          2025,
+          12,
+          20
+        ]
+      ]
+    },
+    "author": [
+      {
+        "family": "Shu",
+        "given": "Hua"
+      },
+      {
+        "family": "Zhou",
+        "given": "Wei"
+      },
+      {
+        "family": "Yan",
+        "given": "Ming"
+      },
+      {
+        "family": "Kliegl",
+        "given": "Reinhold"
+      }
+    ],
+    "container-title": "Attention, Perception, & Psychophysics",
+    "id": "shu2011FontSizeModulates",
+    "issue": "2",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "keyword": "Chinese,Eye movement,Font size,Saccade",
+    "language": "en-US",
+    "page": "482-490",
+    "title": "Font size modulates saccade-target selection in Chinese reading",
+    "type": "article-journal",
+    "volume": "73"
+  },
+  {
+    "DOI": "10.3758/s13428-024-02523-z",
+    "URL": "https://doi.org/10.3758/s13428-024-02523-z",
+    "author": [
+      {
+        "family": "Yan",
+        "given": "Ming"
+      },
+      {
+        "family": "Pan",
+        "given": "Jinger"
+      },
+      {
+        "family": "Kliegl",
+        "given": "Reinhold"
+      }
+    ],
+    "container-title": "Behavior Research Methods",
+    "id": "sl918_bsc_ii",
+    "issue": "2",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "title": "The Beijing Sentence Corpus II: A cross-script comparison between traditional and simplified Chinese sentence reading",
+    "type": "article-journal",
+    "volume": "57"
+  },
+  {
+    "DOI": "10.18653/v1/2026.emnlp-main.2435",
+    "URL": "https://aclanthology.org/2026.emnlp-main.2435/",
+    "author": [
+      {
+        "family": "Scozzaro",
+        "given": "Calogero Jerik"
+      },
+      {
+        "family": "Delsanto",
+        "given": "Matteo"
+      },
+      {
+        "family": "Pasquet",
+        "given": "Sara"
+      },
+      {
+        "family": "Revelli",
+        "given": "Luisa"
+      },
+      {
+        "family": "Mastropaolo",
+        "given": "Antonio"
+      },
+      {
+        "family": "Radicioni",
+        "given": "Daniele P."
+      }
+    ],
+    "container-title": "Proceedings of the 2026 conference on empirical methods in natural language processing",
+    "id": "sl918_cervino",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "page": "55269-55283",
+    "publisher": "Association for Computational Linguistics",
+    "title": "CERVINO: A large-scale eye-tracking resource of Italian legal texts",
+    "title-short": "CERVINO",
+    "type": "paper-conference"
+  },
+  {
+    "DOI": "10.1038/s41597-022-01464-6",
+    "URL": "https://doi.org/10.1038/s41597-022-01464-6",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "Guangyao"
+      },
+      {
+        "family": "Yao",
+        "given": "Panpan"
+      },
+      {
+        "family": "Ma",
+        "given": "Guojie"
+      },
+      {
+        "family": "Wang",
+        "given": "Jingwen"
+      },
+      {
+        "family": "Zhou",
+        "given": "Junyi"
+      },
+      {
+        "family": "Huang",
+        "given": "Linjieqiong"
+      },
+      {
+        "family": "Xu",
+        "given": "Pingping"
+      },
+      {
+        "family": "Chen",
+        "given": "Lijing"
+      },
+      {
+        "family": "Chen",
+        "given": "Songlin"
+      },
+      {
+        "family": "Gu",
+        "given": "Junjuan"
+      },
+      {
+        "family": "Wei",
+        "given": "Wei"
+      },
+      {
+        "family": "Cheng",
+        "given": "Xi"
+      },
+      {
+        "family": "Hua",
+        "given": "Huimin"
+      },
+      {
+        "family": "Liu",
+        "given": "Pingping"
+      },
+      {
+        "family": "Lou",
+        "given": "Ya"
+      },
+      {
+        "family": "Shen",
+        "given": "Wei"
+      },
+      {
+        "family": "Bao",
+        "given": "Yaqian"
+      },
+      {
+        "family": "Liu",
+        "given": "Jiayu"
+      },
+      {
+        "family": "Lin",
+        "given": "Nan"
+      },
+      {
+        "family": "Li",
+        "given": "Xingshan"
+      }
+    ],
+    "container-title": "Scientific Data",
+    "id": "sl918_chinese_reading",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "title": "The database of eye-movement measures on words in Chinese reading",
+    "type": "article-journal",
+    "volume": "9"
+  },
+  {
+    "DOI": "10.1145/3715669.3723120",
+    "URL": "https://doi.org/10.1145/3715669.3723120",
+    "author": [
+      {
+        "family": "Bondar",
+        "given": "Anna"
+      },
+      {
+        "family": "Reich",
+        "given": "David Robert"
+      },
+      {
+        "family": "Jäger",
+        "given": "Lena Ann"
+      }
+    ],
+    "container-title": "Proceedings of the 2025 symposium on eye tracking research and applications",
+    "id": "sl918_colagaze",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "page": "1-9",
+    "title": "CoLAGaze: A Corpus of Eye Movements for Linguistic Acceptability",
+    "type": "paper-conference"
+  },
+  {
+    "DOI": "10.3758/s13428-020-01397-1",
+    "author": [
+      {
+        "family": "Schmidtke",
+        "given": "Daniel"
+      },
+      {
+        "family": "Van Dyke",
+        "given": "Julie A."
+      },
+      {
+        "family": "Kuperman",
+        "given": "Victor"
+      }
+    ],
+    "container-title": "Behavior Research Methods",
+    "id": "hera_source_complex_full",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "page": "59-77",
+    "title": "CompLex: An eye-movement database of compound word reading in english",
+    "title-short": "CompLex",
+    "type": "article-journal",
+    "volume": "53"
+  },
+  {
+    "DOI": "10.3758/s13428-020-01397-1",
+    "author": [
+      {
+        "family": "Schmidtke",
+        "given": "Daniel"
+      },
+      {
+        "family": "Van Dyke",
+        "given": "Julie A."
+      },
+      {
+        "family": "Kuperman",
+        "given": "Victor"
+      }
+    ],
+    "container-title": "Behavior Research Methods",
+    "id": "hera_source_complex_targets",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "page": "59-77",
+    "title": "CompLex: An eye-movement database of compound word reading in english",
+    "title-short": "CompLex",
+    "type": "article-journal",
+    "volume": "53"
+  },
+  {
+    "DOI": "10.3389/fpsyg.2025.1610120",
+    "author": [
+      {
+        "family": "Bordag",
+        "given": "Denisa"
+      },
+      {
+        "family": "Opitz",
+        "given": "Andreas"
+      },
+      {
+        "family": "Berulava",
+        "given": "Hans-Georg"
+      }
+    ],
+    "container-title": "Frontiers in Psychology",
+    "id": "hera_source_b6dr4",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "page": "1610120",
+    "title": "Asymmetry in the retention of content and surface linguistic information during reading in L1 and L2",
+    "type": "article-journal",
+    "volume": "16"
+  },
+  {
+    "URL": "https://aclanthology.org/2022.lrec-1.182/",
+    "author": [
+      {
+        "family": "Hollenstein",
+        "given": "Nora"
+      },
+      {
+        "family": "Barrett",
+        "given": "Maria"
+      },
+      {
+        "family": "Björnsdóttir",
+        "given": "Marina"
+      }
+    ],
+    "container-title": "Proceedings of the thirteenth language resources and evaluation conference",
+    "editor": [
+      {
+        "family": "Calzolari",
+        "given": "Nicoletta"
+      },
+      {
+        "family": "Béchet",
+        "given": "Frédéric"
+      },
+      {
+        "family": "Blache",
+        "given": "Philippe"
+      },
+      {
+        "family": "Choukri",
+        "given": "Khalid"
+      },
+      {
+        "family": "Cieri",
+        "given": "Christopher"
+      },
+      {
+        "family": "Declerck",
+        "given": "Thierry"
+      },
+      {
+        "family": "Goggi",
+        "given": "Sara"
+      },
+      {
+        "family": "Isahara",
+        "given": "Hitoshi"
+      },
+      {
+        "family": "Maegaard",
+        "given": "Bente"
+      },
+      {
+        "family": "Mariani",
+        "given": "Joseph"
+      },
+      {
+        "family": "Mazo",
+        "given": "Hélène"
+      },
+      {
+        "family": "Odijk",
+        "given": "Jan"
+      },
+      {
+        "family": "Piperidis",
+        "given": "Stelios"
+      }
+    ],
+    "id": "sl918_copco2022",
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          6
+        ]
+      ]
+    },
+    "page": "1712-1720",
+    "publisher": "European Language Resources Association",
+    "publisher-place": "Marseille, France",
+    "title": "The copenhagen corpus of eye tracking recordings from natural reading of Danish texts",
+    "type": "paper-conference"
+  },
+  {
+    "URL": "https://aclanthology.org/2023.nodalida-1.7/",
+    "author": [
+      {
+        "family": "Björnsdóttir",
+        "given": "Marina"
+      },
+      {
+        "family": "Hollenstein",
+        "given": "Nora"
+      },
+      {
+        "family": "Barrett",
+        "given": "Maria"
+      }
+    ],
+    "container-title": "Proceedings of the 24th Nordic conference on computational linguistics (NoDaLiDa)",
+    "editor": [
+      {
+        "family": "Alumäe",
+        "given": "Tanel"
+      },
+      {
+        "family": "Fishel",
+        "given": "Mark"
+      }
+    ],
+    "id": "sl918_copco2023",
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          5
+        ]
+      ]
+    },
+    "page": "60-70",
+    "publisher": "University of Tartu Library",
+    "publisher-place": "Tórshavn, Faroe Islands",
+    "title": "Dyslexia prediction from natural reading of Danish texts",
+    "type": "paper-conference"
+  },
+  {
+    "URL": "https://aclanthology.org/2024.lrec-main.1187/",
+    "author": [
+      {
+        "family": "Reich",
+        "given": "David R."
+      },
+      {
+        "family": "Deng",
+        "given": "Shuwen"
+      },
+      {
+        "family": "Björnsdóttir",
+        "given": "Marina"
+      },
+      {
+        "family": "Jäger",
+        "given": "Lena"
+      },
+      {
+        "family": "Hollenstein",
+        "given": "Nora"
+      }
+    ],
+    "container-title": "Proceedings of the 2024 joint international conference on computational linguistics, language resources and evaluation (LREC-COLING 2024)",
+    "editor": [
+      {
+        "family": "Calzolari",
+        "given": "Nicoletta"
+      },
+      {
+        "family": "Kan",
+        "given": "Min-Yen"
+      },
+      {
+        "family": "Hoste",
+        "given": "Veronique"
+      },
+      {
+        "family": "Lenci",
+        "given": "Alessandro"
+      },
+      {
+        "family": "Sakti",
+        "given": "Sakriani"
+      },
+      {
+        "family": "Xue",
+        "given": "Nianwen"
+      }
+    ],
+    "id": "sl918_copco2024",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          5
+        ]
+      ]
+    },
+    "page": "13586-13594",
+    "publisher": "ELRA and ICCL",
+    "publisher-place": "Torino, Italia",
+    "title": "Reading does not equal reading: Comparing, simulating and exploiting reading behavior across populations",
+    "title-short": "Reading does not equal reading",
+    "type": "paper-conference"
+  },
+  {
+    "DOI": "10.1038/s41597-026-06798-z",
+    "URL": "https://doi.org/10.1038/s41597-026-06798-z",
+    "author": [
+      {
+        "family": "Travi",
+        "given": "Fermin"
+      },
+      {
+        "family": "Bianchi",
+        "given": "Bruno"
+      },
+      {
+        "family": "Slezak",
+        "given": "Diego Fernandez"
+      },
+      {
+        "family": "Kamienkowski",
+        "given": "Juan E"
+      }
+    ],
+    "container-title": "Scientific Data",
+    "id": "sl918_cuentos",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "title": "Cuentos: A Large-Scale Eye-Tracking Reading Corpus on Spanish Narrative Texts",
+    "type": "article-journal",
+    "volume": "13"
+  },
+  {
+    "DOI": "10.3758/s13428-024-02565-3",
+    "author": [
+      {
+        "family": "Schmidtke",
+        "given": "Daniel"
+      },
+      {
+        "family": "Van Dyke",
+        "given": "Julie A."
+      },
+      {
+        "family": "Kuperman",
+        "given": "Victor"
+      }
+    ],
+    "container-title": "Behavior Research Methods",
+    "id": "hera_source_derlex_targets",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "page": "11",
+    "title": "DerLex: An eye-movement database of derived word reading in english",
+    "title-short": "DerLex",
+    "type": "article-journal",
+    "volume": "57"
+  },
+  {
+    "DOI": "10.1177/17470218231223858",
+    "author": [
+      {
+        "family": "Wong",
+        "given": "Roslyn"
+      },
+      {
+        "family": "Veldre",
+        "given": "Aaron"
+      },
+      {
+        "family": "Andrews",
+        "given": "Sally"
+      }
+    ],
+    "container-title": "Quarterly Journal of Experimental Psychology",
+    "id": "hera_source_5rgck",
+    "issue": "10",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "page": "2040-2064",
+    "title": "Looking for immediate and downstream evidence of lexical prediction in eye movements during reading",
+    "type": "article-journal",
+    "volume": "77"
+  },
+  {
+    "URL": "https://websites.uta.edu/jeffreyw/presentations/",
+    "author": [
+      {
+        "family": "Witzel",
+        "given": "Jeffrey"
+      },
+      {
+        "family": "Witzel",
+        "given": "Naoko"
+      }
+    ],
+    "id": "hera_source_emrld",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "note": "Poster presented at the 38th Annual Conference on Human Sentence Processing, University of Maryland, College Park, MD. Source corpus: https://osf.io/dczvb/.",
+    "title": "The eye movement, reading, and language development (EMRLD) corpus",
+    "type": "manuscript"
+  },
+  {
+    "DOI": "10.3758/s13428-025-02677-4",
+    "ISSN": "1554-3528",
+    "URL": "http://dx.doi.org/10.3758/s13428-025-02677-4",
+    "author": [
+      {
+        "family": "Bolliger",
+        "given": "Lena S."
+      },
+      {
+        "family": "Haller",
+        "given": "Patrick"
+      },
+      {
+        "family": "Cretton",
+        "given": "Isabelle C. R."
+      },
+      {
+        "family": "Reich",
+        "given": "David R."
+      },
+      {
+        "family": "Kew",
+        "given": "Tannon"
+      },
+      {
+        "family": "Jäger",
+        "given": "Lena A."
+      }
+    ],
+    "container-title": "Behavior Research Methods",
+    "id": "bolliger2025emtec",
+    "issue": "7",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "page": "189",
+    "publisher": "Springer Science and Business Media LLC",
+    "title": "EMTeC: A corpus of eye movements on machine-generated texts",
+    "title-short": "EMTeC",
+    "type": "article-journal",
+    "volume": "57"
+  },
+  {
+    "DOI": "10.5281/zenodo.13332133",
+    "accessed": {
+      "date-parts": [
+        [
+          2025,
+          12,
+          18
+        ]
+      ]
+    },
+    "author": [
+      {
+        "family": "Dostalova",
+        "given": "Nicol"
+      },
+      {
+        "family": "Svaricek",
+        "given": "Roman"
+      },
+      {
+        "family": "Sedmidubsky",
+        "given": "Jan"
+      },
+      {
+        "family": "Culemann",
+        "given": "Wolf"
+      },
+      {
+        "family": "Sasinka",
+        "given": "Cenek"
+      },
+      {
+        "family": "Zezula",
+        "given": "Pavel"
+      },
+      {
+        "family": "Cenek",
+        "given": "Jiri"
+      }
+    ],
+    "id": "dostalova2025ETDD70EyeTrackingDyslexia",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "language": "en-US",
+    "publisher": "Zenodo",
+    "title": "ETDD70: Eye-tracking dyslexia dataset",
+    "title-short": "ETDD70",
+    "type": "dataset"
+  },
+  {
+    "DOI": "10.31219/osf.io/tfdyh_v1",
+    "URL": "https://doi.org/10.31219/osf.io/tfdyh_v1",
+    "author": [
+      {
+        "family": "Pescuma",
+        "given": "Valentina N."
+      },
+      {
+        "family": "Crepaldi",
+        "given": "Davide"
+      },
+      {
+        "family": "Ktori",
+        "given": "Maria"
+      }
+    ],
+    "container-title": "OSF Preprints",
+    "id": "hera_source_eyereadit",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "note": "Preprint; original dataset at https://osf.io/hx2sj/.",
+    "title": "EyeReadIt: A developmental eye-tracking corpus of text reading in italian",
+    "title-short": "EyeReadIt",
+    "type": "article-journal"
+  },
+  {
+    "DOI": "10.1017/s0142716426100629",
+    "author": [
+      {
+        "family": "Cipitria",
+        "given": "Saioa"
+      },
+      {
+        "family": "Knell",
+        "given": "Georgia"
+      },
+      {
+        "family": "Loerts",
+        "given": "Hanneke"
+      },
+      {
+        "family": "Michel",
+        "given": "Marije"
+      },
+      {
+        "family": "De Cuypere",
+        "given": "Ludovic"
+      },
+      {
+        "family": "Struys",
+        "given": "Esli"
+      },
+      {
+        "family": "Housen",
+        "given": "Alex"
+      }
+    ],
+    "container-title": "Applied Psycholinguistics",
+    "id": "hera_source_eyesal_1",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "page": "e19",
+    "title": "The role of perceptual salience in L2 morphology acquisition: Attention, awareness, and intake",
+    "title-short": "The role of perceptual salience in L2 morphology acquisition",
+    "type": "article-journal",
+    "volume": "47"
+  },
+  {
+    "DOI": "10.18710/CUNAFX",
+    "author": [
+      {
+        "family": "Cipitria",
+        "given": "Saioa"
+      },
+      {
+        "family": "Knell",
+        "given": "Georgia"
+      },
+      {
+        "family": "Michel",
+        "given": "Marije"
+      },
+      {
+        "family": "De Cuypere",
+        "given": "Ludovic"
+      },
+      {
+        "family": "Struys",
+        "given": "Esli"
+      },
+      {
+        "family": "Housen",
+        "given": "Alex"
+      }
+    ],
+    "id": "hera_source_eyesal_2",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "note": "Replication dataset; associated article listed by the source as forthcoming in Dutch Journal of Applied Linguistics.",
+    "publisher": "DataverseNO",
+    "title": "Replication data for: Perceptual and psycholinguistic salience in second language acquisition: The role of orthographic length and semantic redundancy",
+    "title-short": "Replication data for",
+    "type": "dataset"
+  },
+  {
+    "DOI": "10.3389/flang.2026.1736089",
+    "author": [
+      {
+        "family": "Knell",
+        "given": "Georgia"
+      },
+      {
+        "family": "Cipitria",
+        "given": "Saioa"
+      },
+      {
+        "family": "De Cuypere",
+        "given": "Ludovic"
+      },
+      {
+        "family": "Housen",
+        "given": "Alex"
+      },
+      {
+        "family": "Struys",
+        "given": "Esli"
+      }
+    ],
+    "container-title": "Frontiers in Language Sciences",
+    "id": "hera_source_eyesal_boundedness",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "page": "1736089",
+    "title": "Bound to be noticed? Opposing effects of boundedness on attention to morphemes in L2 reading",
+    "type": "article-journal",
+    "volume": "5"
+  },
+  {
+    "DOI": "10.1016/j.cogpsych.2024.101691",
+    "author": [
+      {
+        "family": "Staub",
+        "given": "Adrian"
+      },
+      {
+        "family": "McMurray",
+        "given": "Harper"
+      },
+      {
+        "family": "Wickett",
+        "given": "Anthony"
+      }
+    ],
+    "container-title": "Cognitive Psychology",
+    "id": "hera_source_function_word_errors",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "page": "101691",
+    "title": "Perceptual inference corrects function word errors in reading: Errors that are not noticed do not disrupt eye movements",
+    "title-short": "Perceptual inference corrects function word errors in reading",
+    "type": "article-journal",
+    "volume": "154"
+  },
+  {
+    "DOI": "10.18653/v1/2024.emnlp-main.11",
+    "URL": "https://doi.org/10.18653/v1/2024.emnlp-main.11",
+    "author": [
+      {
+        "family": "Alacam",
+        "given": "Özge"
+      },
+      {
+        "family": "Hoeken",
+        "given": "Sanne"
+      },
+      {
+        "family": "Zarrieß",
+        "given": "Sina"
+      }
+    ],
+    "container-title": "Proceedings of the 2024 conference on empirical methods in natural language processing",
+    "id": "sl918_gaze4hate",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "page": "187-205",
+    "title": "Eyes Don’t Lie: Subjective Hate Annotation and Detection with Gaze",
+    "type": "paper-conference"
+  },
+  {
+    "DOI": "10.3758/s13428-016-0734-0",
+    "ISSN": "1554-3528",
+    "URL": "http://dx.doi.org/10.3758/s13428-016-0734-0",
+    "author": [
+      {
+        "family": "Cop",
+        "given": "Uschi"
+      },
+      {
+        "family": "Dirix",
+        "given": "Nicolas"
+      },
+      {
+        "family": "Drieghe",
+        "given": "Denis"
+      },
+      {
+        "family": "Duyck",
+        "given": "Wouter"
+      }
+    ],
+    "container-title": "Behavior Research Methods",
+    "id": "cop2017geco",
+    "issue": "2",
+    "issued": {
+      "date-parts": [
+        [
+          2017,
+          5
+        ]
+      ]
+    },
+    "page": "602-615",
+    "publisher": "Springer Science and Business Media LLC",
+    "title": "Presenting GECO: An eyetracking corpus of monolingual and bilingual sentence reading",
+    "title-short": "Presenting GECO",
+    "type": "article-journal",
+    "volume": "49"
+  },
+  {
+    "DOI": "10.3758/s13428-022-01931-3",
+    "ISSN": "1554-3528",
+    "URL": "http://dx.doi.org/10.3758/s13428-022-01931-3",
+    "author": [
+      {
+        "family": "Sui",
+        "given": "Longjiao"
+      },
+      {
+        "family": "Dirix",
+        "given": "Nicolas"
+      },
+      {
+        "family": "Woumans",
+        "given": "Evy"
+      },
+      {
+        "family": "Duyck",
+        "given": "Wouter"
+      }
+    ],
+    "container-title": "Behavior Research Methods",
+    "id": "sui2023gecocn",
+    "issue": "6",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "page": "2743-2763",
+    "publisher": "Springer Science and Business Media LLC",
+    "title": "GECO-CN: Ghent Eye-tracking COrpus of sentence reading for Chinese-English bilinguals",
+    "title-short": "GECO-CN",
+    "type": "article-journal",
+    "volume": "55"
+  },
+  {
+    "DOI": "10.18653/v1/2026.eacl-long.107",
+    "ISBN": "979-8-89176-380-7",
+    "URL": "https://aclanthology.org/2026.eacl-long.107/",
+    "author": [
+      {
+        "family": "Säuberli",
+        "given": "Andreas"
+      },
+      {
+        "family": "Jepifanova",
+        "given": "Darja"
+      },
+      {
+        "family": "Frassinelli",
+        "given": "Diego"
+      },
+      {
+        "family": "Plank",
+        "given": "Barbara"
+      }
+    ],
+    "container-title": "Proceedings of the 19th conference of the European chapter of the Association for Computational Linguistics (volume 1: Long papers)",
+    "editor": [
+      {
+        "family": "Demberg",
+        "given": "Vera"
+      },
+      {
+        "family": "Inui",
+        "given": "Kentaro"
+      },
+      {
+        "family": "Marquez",
+        "given": "Lluís"
+      }
+    ],
+    "id": "sl918_ggtg",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          3
+        ]
+      ]
+    },
+    "page": "2383-2397",
+    "publisher": "Association for Computational Linguistics",
+    "publisher-place": "Rabat, Morocco",
+    "title": "Controlling reading ease with gaze-guided text generation",
+    "type": "paper-conference"
+  },
+  {
+    "DOI": "10.1016/j.jml.2024.104605",
+    "author": [
+      {
+        "family": "Bordag",
+        "given": "Denisa"
+      },
+      {
+        "family": "Opitz",
+        "given": "Andreas"
+      }
+    ],
+    "container-title": "Journal of Memory and Language",
+    "id": "hera_source_wuaqc",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "page": "104605",
+    "title": "Retention of grammatical information by L1 and L2 readers: The role of form and meaning",
+    "title-short": "Retention of grammatical information by L1 and L2 readers",
+    "type": "article-journal",
+    "volume": "141"
+  },
+  {
+    "DOI": "10.1016/j.cognition.2022.105289",
+    "author": [
+      {
+        "family": "Hahn",
+        "given": "Michael"
+      },
+      {
+        "family": "Keller",
+        "given": "Frank"
+      }
+    ],
+    "container-title": "Cognition",
+    "id": "hera_source_hahn",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "page": "105289",
+    "title": "Modeling task effects in human reading with neural network-based attention",
+    "type": "article-journal",
+    "volume": "230"
+  },
+  {
+    "DOI": "10.1038/s41597-023-02813-9",
+    "ISSN": "2052-4463",
+    "URL": "http://dx.doi.org/10.1038/s41597-023-02813-9",
+    "author": [
+      {
+        "family": "Wu",
+        "given": "Yushu"
+      },
+      {
+        "family": "Kit",
+        "given": "Chunyu"
+      }
+    ],
+    "container-title": "Scientific Data",
+    "id": "wu2023hkc",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          12
+        ]
+      ]
+    },
+    "page": "899",
+    "publisher": "Springer Science and Business Media LLC",
+    "title": "Hong Kong Corpus of Chinese sentence and passage reading",
+    "type": "article-journal",
+    "volume": "10"
+  },
+  {
+    "DOI": "10.18653/v1/2023.findings-emnlp.764",
+    "URL": "https://doi.org/10.18653/v1/2023.findings-emnlp.764",
+    "author": [
+      {
+        "family": "Maharaj",
+        "given": "Kishan"
+      },
+      {
+        "family": "Saxena",
+        "given": "Ashita"
+      },
+      {
+        "family": "Kumar",
+        "given": "Raja"
+      },
+      {
+        "family": "Mishra",
+        "given": "Abhijit"
+      },
+      {
+        "family": "Bhattacharyya",
+        "given": "Pushpak"
+      }
+    ],
+    "container-title": "Findings of the association for computational linguistics: EMNLP 2023",
+    "id": "sl918_iitb_hgc",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "page": "11424-11438",
+    "title": "Eyes Show the Way: Modelling Gaze Behaviour for Hallucination Detection",
+    "type": "paper-conference"
+  },
+  {
+    "URL": "https://aclanthology.org/2024.lrec-main.802/",
+    "author": [
+      {
+        "family": "Zermiani",
+        "given": "Francesca"
+      },
+      {
+        "family": "Dhar",
+        "given": "Prajit"
+      },
+      {
+        "family": "Sood",
+        "given": "Ekta"
+      },
+      {
+        "family": "Kögel",
+        "given": "Fabian"
+      },
+      {
+        "family": "Bulling",
+        "given": "Andreas"
+      },
+      {
+        "family": "Wirzberger",
+        "given": "Maria"
+      }
+    ],
+    "container-title": "Proceedings of the 2024 joint international conference on computational linguistics, language resources and evaluation (LREC-COLING 2024)",
+    "editor": [
+      {
+        "family": "Calzolari",
+        "given": "Nicoletta"
+      },
+      {
+        "family": "Kan",
+        "given": "Min-Yen"
+      },
+      {
+        "family": "Hoste",
+        "given": "Veronique"
+      },
+      {
+        "family": "Lenci",
+        "given": "Alessandro"
+      },
+      {
+        "family": "Sakti",
+        "given": "Sakriani"
+      },
+      {
+        "family": "Xue",
+        "given": "Nianwen"
+      }
+    ],
+    "id": "sl918_interead",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          5
+        ]
+      ]
+    },
+    "page": "9154-9169",
+    "publisher": "ELRA and ICCL",
+    "publisher-place": "Torino, Italia",
+    "title": "InteRead: An eye tracking dataset of interrupted reading",
+    "title-short": "InteRead",
+    "type": "paper-conference"
+  },
+  {
+    "DOI": "10.1177/10870547251333819",
+    "ISSN": "1087-0547",
+    "accessed": {
+      "date-parts": [
+        [
+          2025,
+          5,
+          3
+        ]
+      ]
+    },
+    "author": [
+      {
+        "family": "Kyriacou",
+        "given": "Marianna"
+      },
+      {
+        "family": "Rummelhoff",
+        "given": "Cecilie"
+      },
+      {
+        "family": "Köder",
+        "given": "Franziska"
+      }
+    ],
+    "container-title": "Journal of Attention Disorders",
+    "id": "kyriacouIronyProcessingAdults2025",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "page": "10870547251333819",
+    "publisher": "SAGE Publications Inc",
+    "title": "Irony processing in adults with ADHD: Evidence from eye-tracking and executive attention tasks",
+    "title-short": "Irony Processing in Adults with ADHD",
+    "type": "article-journal"
+  },
+  {
+    "DOI": "10.3758/s13428-026-03229-0",
+    "author": [
+      {
+        "family": "Hao",
+        "given": "Yuqi"
+      },
+      {
+        "family": "Sakai",
+        "given": "Hiromu"
+      },
+      {
+        "family": "Li",
+        "given": "Qingtong"
+      },
+      {
+        "family": "Yan",
+        "given": "Ming"
+      }
+    ],
+    "container-title": "Behavior Research Methods",
+    "id": "hera_source_jsc",
+    "issue": "12",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "page": "344",
+    "title": "The japanese sentence corpus: Eye-movement data on sentence reading with word predictability norms",
+    "title-short": "The japanese sentence corpus",
+    "type": "article-journal",
+    "volume": "58"
+  },
+  {
+    "DOI": "10.1080/10888438.2018.1439036",
+    "author": [
+      {
+        "family": "Korinth",
+        "given": "Sebastian P."
+      },
+      {
+        "family": "Fiebach",
+        "given": "Christian J."
+      }
+    ],
+    "container-title": "Scientific Studies of Reading",
+    "id": "hera_source_korinth",
+    "issue": "4",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "page": "289-307",
+    "title": "Improving silent reading performance through feedback on eye movements: A feasibility study",
+    "title-short": "Improving silent reading performance through feedback on eye movements",
+    "type": "article-journal",
+    "volume": "22"
+  },
+  {
+    "DOI": "10.3758/s13428-021-01772-6",
+    "ISSN": "1554-3528",
+    "URL": "http://dx.doi.org/10.3758/s13428-021-01772-6",
+    "author": [
+      {
+        "family": "Siegelman",
+        "given": "Noam"
+      },
+      {
+        "family": "Schroeder",
+        "given": "Sascha"
+      },
+      {
+        "family": "Acartürk",
+        "given": "Cengiz"
+      },
+      {
+        "family": "Ahn",
+        "given": "Hee-Don"
+      },
+      {
+        "family": "Alexeeva",
+        "given": "Svetlana"
+      },
+      {
+        "family": "Amenta",
+        "given": "Simona"
+      },
+      {
+        "family": "Bertram",
+        "given": "Raymond"
+      },
+      {
+        "family": "Bonandrini",
+        "given": "Rolando"
+      },
+      {
+        "family": "Brysbaert",
+        "given": "Marc"
+      },
+      {
+        "family": "Chernova",
+        "given": "Daria"
+      },
+      {
+        "family": "Da Fonseca",
+        "given": "Sara Maria"
+      },
+      {
+        "family": "Dirix",
+        "given": "Nicolas"
+      },
+      {
+        "family": "Duyck",
+        "given": "Wouter"
+      },
+      {
+        "family": "Fella",
+        "given": "Argyro"
+      },
+      {
+        "family": "Frost",
+        "given": "Ram"
+      },
+      {
+        "family": "Gattei",
+        "given": "Carolina A."
+      },
+      {
+        "family": "Kalaitzi",
+        "given": "Areti"
+      },
+      {
+        "family": "Kwon",
+        "given": "Nayoung"
+      },
+      {
+        "family": "Lõo",
+        "given": "Kaidi"
+      },
+      {
+        "family": "Marelli",
+        "given": "Marco"
+      },
+      {
+        "family": "Papadopoulos",
+        "given": "Timothy C."
+      },
+      {
+        "family": "Protopapas",
+        "given": "Athanassios"
+      },
+      {
+        "family": "Savo",
+        "given": "Satu"
+      },
+      {
+        "family": "Shalom",
+        "given": "Diego E."
+      },
+      {
+        "family": "Slioussar",
+        "given": "Natalia"
+      },
+      {
+        "family": "Stein",
+        "given": "Roni"
+      },
+      {
+        "family": "Sui",
+        "given": "Longjiao"
+      },
+      {
+        "family": "Taboh",
+        "given": "Analí"
+      },
+      {
+        "family": "Tønnesen",
+        "given": "Veronica"
+      },
+      {
+        "family": "Usal",
+        "given": "Kerem Alp"
+      },
+      {
+        "family": "Kuperman",
+        "given": "Victor"
+      }
+    ],
+    "container-title": "Behavior Research Methods",
+    "id": "siegelman2022meco",
+    "issue": "6",
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          2
+        ]
+      ]
+    },
+    "page": "2843-2863",
+    "publisher": "Springer Science and Business Media LLC",
+    "title": "Expanding horizons of cross-linguistic research on reading: The Multilingual Eye-movement Corpus (MECO)",
+    "title-short": "Expanding horizons of cross-linguistic research on reading",
+    "type": "article-journal",
+    "volume": "54"
+  },
+  {
+    "DOI": "10.1017/s0272263121000954",
+    "ISSN": "1470-1545",
+    "URL": "http://dx.doi.org/10.1017/s0272263121000954",
+    "author": [
+      {
+        "family": "Kuperman",
+        "given": "Victor"
+      },
+      {
+        "family": "Siegelman",
+        "given": "Noam"
+      },
+      {
+        "family": "Schroeder",
+        "given": "Sascha"
+      },
+      {
+        "family": "Acartürk",
+        "given": "Cengiz"
+      },
+      {
+        "family": "Alexeeva",
+        "given": "Svetlana"
+      },
+      {
+        "family": "Amenta",
+        "given": "Simona"
+      },
+      {
+        "family": "Bertram",
+        "given": "Raymond"
+      },
+      {
+        "family": "Bonandrini",
+        "given": "Rolando"
+      },
+      {
+        "family": "Brysbaert",
+        "given": "Marc"
+      },
+      {
+        "family": "Chernova",
+        "given": "Daria"
+      },
+      {
+        "family": "Da Fonseca",
+        "given": "Sara Maria"
+      },
+      {
+        "family": "Dirix",
+        "given": "Nicolas"
+      },
+      {
+        "family": "Duyck",
+        "given": "Wouter"
+      },
+      {
+        "family": "Fella",
+        "given": "Argyro"
+      },
+      {
+        "family": "Frost",
+        "given": "Ram"
+      },
+      {
+        "family": "Gattei",
+        "given": "Carolina A."
+      },
+      {
+        "family": "Kalaitzi",
+        "given": "Areti"
+      },
+      {
+        "family": "Lõo",
+        "given": "Kaidi"
+      },
+      {
+        "family": "Marelli",
+        "given": "Marco"
+      },
+      {
+        "family": "Nisbet",
+        "given": "Kelly"
+      },
+      {
+        "family": "Papadopoulos",
+        "given": "Timothy C."
+      },
+      {
+        "family": "Protopapas",
+        "given": "Athanassios"
+      },
+      {
+        "family": "Savo",
+        "given": "Satu"
+      },
+      {
+        "family": "Shalom",
+        "given": "Diego E."
+      },
+      {
+        "family": "Slioussar",
+        "given": "Natalia"
+      },
+      {
+        "family": "Stein",
+        "given": "Roni"
+      },
+      {
+        "family": "Sui",
+        "given": "Longjiao"
+      },
+      {
+        "family": "Taboh",
+        "given": "Analí"
+      },
+      {
+        "family": "Tønnesen",
+        "given": "Veronica"
+      },
+      {
+        "family": "Usal",
+        "given": "Kerem Alp"
+      }
+    ],
+    "container-title": "Studies in Second Language Acquisition",
+    "id": "kuperman2023meco",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          3
+        ]
+      ]
+    },
+    "page": "3-37",
+    "publisher": "Cambridge University Press (CUP)",
+    "title": "Text reading in English as a second language: Evidence from the Multilingual Eye-Movements Corpus",
+    "title-short": "Text reading in English as a second language",
+    "type": "article-journal",
+    "volume": "45"
+  },
+  {
+    "DOI": "10.1017/s0272263125000105",
+    "ISSN": "1470-1545",
+    "URL": "http://dx.doi.org/10.1017/s0272263125000105",
+    "author": [
+      {
+        "family": "Kuperman",
+        "given": "Victor"
+      },
+      {
+        "family": "Schroeder",
+        "given": "Sascha"
+      },
+      {
+        "family": "Acartürk",
+        "given": "Cengiz"
+      },
+      {
+        "family": "Agrawal",
+        "given": "Niket"
+      },
+      {
+        "family": "Alexandre",
+        "given": "Dominick M."
+      },
+      {
+        "family": "Bolliger",
+        "given": "Lena S."
+      },
+      {
+        "family": "Brasser",
+        "given": "Jan"
+      },
+      {
+        "family": "Campos-Rojas",
+        "given": "César"
+      },
+      {
+        "family": "Drieghe",
+        "given": "Denis"
+      },
+      {
+        "family": "Đurđević",
+        "given": "Dušica Filipović"
+      },
+      {
+        "family": "Gadelha de Freitas",
+        "given": "Luiz Vinicius"
+      },
+      {
+        "family": "Goldina",
+        "given": "Sofya"
+      },
+      {
+        "family": "Orellana",
+        "given": "Romualdo Ibáñez"
+      },
+      {
+        "family": "Jäger",
+        "given": "Lena A."
+      },
+      {
+        "family": "Jóhannesson",
+        "given": "Ómar I."
+      },
+      {
+        "family": "Khare",
+        "given": "Anurag"
+      },
+      {
+        "family": "Kharlamov",
+        "given": "Nik"
+      },
+      {
+        "family": "Knudsen",
+        "given": "Hanne B. S."
+      },
+      {
+        "family": "Kristjánsson",
+        "given": "Árni"
+      },
+      {
+        "family": "Lee",
+        "given": "Charlotte E."
+      },
+      {
+        "family": "Lee",
+        "given": "Jun Ren"
+      },
+      {
+        "family": "Leite",
+        "given": "Marina P. T."
+      },
+      {
+        "family": "Mancini",
+        "given": "Simona"
+      },
+      {
+        "family": "Mihajlović",
+        "given": "Nataša"
+      },
+      {
+        "family": "Mišić",
+        "given": "Ksenija"
+      },
+      {
+        "family": "Orekhova",
+        "given": "Miloslava"
+      },
+      {
+        "family": "Parshina",
+        "given": "Olga"
+      },
+      {
+        "family": "Popović Stijačić",
+        "given": "Milica"
+      },
+      {
+        "family": "Protopapas",
+        "given": "Athanassios"
+      },
+      {
+        "family": "Reich",
+        "given": "David R."
+      },
+      {
+        "family": "Rimzhim",
+        "given": "Anurag"
+      },
+      {
+        "family": "Rothe-Neves",
+        "given": "Rui"
+      },
+      {
+        "family": "Sá",
+        "given": "Thais M. M."
+      },
+      {
+        "family": "Santana Covarrubias",
+        "given": "Andrea"
+      },
+      {
+        "family": "Sekerina",
+        "given": "Irina"
+      },
+      {
+        "family": "Sigurdardottir",
+        "given": "Heida M."
+      },
+      {
+        "family": "Smirnova",
+        "given": "Anna"
+      },
+      {
+        "family": "Srivastava",
+        "given": "Priyanka"
+      },
+      {
+        "family": "Teixeira",
+        "given": "Elisangela N."
+      },
+      {
+        "family": "Ugrinic",
+        "given": "Ivana"
+      },
+      {
+        "family": "Usal",
+        "given": "Kerem Alp"
+      },
+      {
+        "family": "Vakulya",
+        "given": "Karolina"
+      },
+      {
+        "family": "Vieira",
+        "given": "João M. M."
+      },
+      {
+        "family": "Verma",
+        "given": "Ark"
+      },
+      {
+        "family": "Wu",
+        "given": "Denise H."
+      },
+      {
+        "family": "Xue",
+        "given": "Jin"
+      },
+      {
+        "family": "Zdravković",
+        "given": "Sunčica"
+      },
+      {
+        "family": "Zhuo",
+        "given": "Junjing"
+      },
+      {
+        "family": "Ziaka",
+        "given": "Laoura"
+      },
+      {
+        "family": "Siegelman",
+        "given": "Noam"
+      }
+    ],
+    "container-title": "Studies in Second Language Acquisition",
+    "id": "kuperman2025meco",
+    "issue": "2",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          3
+        ]
+      ]
+    },
+    "page": "677-695",
+    "publisher": "Cambridge University Press (CUP)",
+    "title": "New data on text reading in English as a second language: The Wave 2 expansion of the Multilingual Eye-Movement Corpus (MECO)",
+    "title-short": "New data on text reading in English as a second language",
+    "type": "article-journal",
+    "volume": "47"
+  },
+  {
+    "DOI": "10.1038/s41597-025-04771-w",
+    "URL": "https://doi.org/10.1038/s41597-025-04771-w",
+    "author": [
+      {
+        "family": "Bao",
+        "given": "Yaqian Borogjoon"
+      },
+      {
+        "family": "Li",
+        "given": "Xingshan"
+      },
+      {
+        "family": "Kuperman",
+        "given": "Victor"
+      }
+    ],
+    "container-title": "Scientific Data",
+    "id": "sl918_meco_mongolian",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "title": "The Eye Movement Database of Passage Reading in Vertically Written Traditional Mongolian",
+    "type": "article-journal",
+    "volume": "12"
+  },
+  {
+    "DOI": "10.1186/s12909-025-08412-z",
+    "author": [
+      {
+        "family": "Soltan",
+        "given": "Marina A."
+      },
+      {
+        "family": "Warrington",
+        "given": "Kayleigh L."
+      },
+      {
+        "family": "Sidhu",
+        "given": "Kiruth"
+      },
+      {
+        "family": "Roney",
+        "given": "Alexander G."
+      },
+      {
+        "family": "McGowan",
+        "given": "Victoria A."
+      },
+      {
+        "family": "Moffatt",
+        "given": "Samuel"
+      },
+      {
+        "family": "Paterson",
+        "given": "Kevin B."
+      },
+      {
+        "family": "Melville",
+        "given": "Colin R."
+      },
+      {
+        "family": "White",
+        "given": "Sarah J."
+      }
+    ],
+    "container-title": "BMC Medical Education",
+    "id": "hera_source_64kcb",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "page": "76",
+    "title": "Reading and skimming clinical information: Insights from experiments examining medical students’ eye movement behaviour",
+    "title-short": "Reading and skimming clinical information",
+    "type": "article-journal",
+    "volume": "26"
+  },
+  {
+    "DOI": "10.1080/23273798.2018.1552007",
+    "author": [
+      {
+        "family": "Mak",
+        "given": "Marloes"
+      },
+      {
+        "family": "Willems",
+        "given": "Roel M."
+      }
+    ],
+    "container-title": "Language, Cognition and Neuroscience",
+    "id": "mak2019mentalsimulation",
+    "issue": "4",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "page": "511-535",
+    "publisher": "Routledge",
+    "title": "Mental simulation during literary reading: Individual differences revealed with eye-tracking",
+    "title-short": "Mental simulation during literary reading",
+    "type": "article-journal",
+    "volume": "34"
+  },
+  {
+    "DOI": "10.1145/3725840",
+    "URL": "https://doi.org/10.1145/3725840",
+    "author": [
+      {
+        "family": "Lopez-Cardona",
+        "given": "Angela"
+      },
+      {
+        "family": "Idesis",
+        "given": "Sebastian"
+      },
+      {
+        "family": "Barreda-Ángeles",
+        "given": "Miguel"
+      },
+      {
+        "family": "Abadal",
+        "given": "Sergi"
+      },
+      {
+        "family": "Arapakis",
+        "given": "Ioannis"
+      }
+    ],
+    "container-title": "Proceedings of the ACM on Human-Computer Interaction",
+    "id": "sl918_oasst_etc",
+    "issue": "3",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "page": "1-29",
+    "title": "OASST-ETC Dataset: Alignment Signals from Eye-tracking Analysis of LLM Responses",
+    "type": "article-journal",
+    "volume": "9"
+  },
+  {
+    "DOI": "10.1038/s41597-025-06272-2",
+    "ISSN": "2052-4463",
+    "URL": "http://dx.doi.org/10.1038/s41597-025-06272-2",
+    "author": [
+      {
+        "family": "Berzak",
+        "given": "Yevgeni"
+      },
+      {
+        "family": "Malmaud",
+        "given": "Jonathan"
+      },
+      {
+        "family": "Shubi",
+        "given": "Omer"
+      },
+      {
+        "family": "Meiri",
+        "given": "Yoav"
+      },
+      {
+        "family": "Lion",
+        "given": "Ella"
+      },
+      {
+        "family": "Levy",
+        "given": "Roger"
+      }
+    ],
+    "container-title": "Scientific Data",
+    "id": "berzak2025onestop",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          12
+        ]
+      ]
+    },
+    "page": "1995",
+    "publisher": "Springer Science and Business Media LLC",
+    "title": "OneStop: A 360-participant English eye tracking dataset with different reading regimes",
+    "title-short": "OneStop",
+    "type": "article-journal",
+    "volume": "12"
+  },
+  {
+    "DOI": "10.1080/20445911.2017.1340303",
+    "URL": "https://doi.org/10.1080/20445911.2017.1340303",
+    "author": [
+      {
+        "family": "Parker",
+        "given": "Adam J."
+      },
+      {
+        "family": "Kirkby",
+        "given": "Julie A."
+      },
+      {
+        "family": "Slattery",
+        "given": "Timothy J."
+      }
+    ],
+    "container-title": "Journal of Cognitive Psychology",
+    "id": "sl918_passage_reading",
+    "issue": "8",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "page": "902-911",
+    "title": "Predictability effects during reading in the absence of parafoveal preview",
+    "type": "article-journal",
+    "volume": "29"
+  },
+  {
+    "DOI": "10.3758/s13428-024-02536-8",
+    "URL": "https://doi.org/10.3758/s13428-024-02536-8",
+    "author": [
+      {
+        "family": "Jakobi",
+        "given": "Deborah N."
+      },
+      {
+        "family": "Kern",
+        "given": "Thomas"
+      },
+      {
+        "family": "Reich",
+        "given": "David R."
+      },
+      {
+        "family": "Haller",
+        "given": "Patrick"
+      },
+      {
+        "family": "Jäger",
+        "given": "Lena A."
+      }
+    ],
+    "container-title": "Behavior Research Methods",
+    "id": "sl918_potec",
+    "issue": "8",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "title": "PoTeC: A German naturalistic eye-tracking-while-reading corpus",
+    "type": "article-journal",
+    "volume": "57"
+  },
+  {
+    "DOI": "10.16910/jemr.8.2.3",
+    "author": [
+      {
+        "family": "Husain",
+        "given": "Samar"
+      },
+      {
+        "family": "Vasishth",
+        "given": "Shravan"
+      },
+      {
+        "family": "Srinivasan",
+        "given": "Narayanan"
+      }
+    ],
+    "container-title": "Journal of Eye Movement Research",
+    "id": "Husain-Vasishth-Srinivasan-2014-hindi",
+    "issue": "2",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "page": "1-12",
+    "title": "Integration and prediction difficulty in Hindi sentence comprehension: Evidence from an eye-tracking corpus",
+    "title-short": "Integration and prediction difficulty in Hindi sentence comprehension",
+    "type": "article-journal",
+    "volume": "8"
+  },
+  {
+    "DOI": "10.3758/s13428-017-0908-4",
+    "ISSN": "1554-3528",
+    "URL": "http://dx.doi.org/10.3758/s13428-017-0908-4",
+    "author": [
+      {
+        "family": "Luke",
+        "given": "Steven G."
+      },
+      {
+        "family": "Christianson",
+        "given": "Kiel"
+      }
+    ],
+    "container-title": "Behavior Research Methods",
+    "id": "luke2018provo",
+    "issue": "2",
+    "issued": {
+      "date-parts": [
+        [
+          2018,
+          5
+        ]
+      ]
+    },
+    "page": "826-833",
+    "publisher": "Springer Science and Business Media LLC",
+    "title": "The Provo Corpus: A large eye-tracking corpus with predictability norms",
+    "title-short": "The Provo Corpus",
+    "type": "article-journal",
+    "volume": "50"
+  },
+  {
+    "DOI": "10.1080/09541440340000213",
+    "URL": "https://doi.org/10.1080/09541440340000213",
+    "author": [
+      {
+        "family": "Kliegl",
+        "given": "Reinhold"
+      },
+      {
+        "family": "Grabner",
+        "given": "Ellen"
+      },
+      {
+        "family": "Rolfs",
+        "given": "Martin"
+      },
+      {
+        "family": "Engbert",
+        "given": "Ralf"
+      }
+    ],
+    "container-title": "European Journal of Cognitive Psychology",
+    "id": "sl918_psc",
+    "issue": "1-2",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "page": "262-284",
+    "title": "Length, frequency, and predictability effects of words on eye movements in reading",
+    "type": "article-journal",
+    "volume": "16"
+  },
+  {
+    "DOI": "10.1037/0096-3445.135.1.12",
+    "URL": "https://doi.org/10.1037/0096-3445.135.1.12",
+    "author": [
+      {
+        "family": "Kliegl",
+        "given": "Reinhold"
+      },
+      {
+        "family": "Nuthmann",
+        "given": "Antje"
+      },
+      {
+        "family": "Engbert",
+        "given": "Ralf"
+      }
+    ],
+    "container-title": "Journal of Experimental Psychology: General",
+    "id": "sl918_psc_2006",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "page": "12-35",
+    "title": "Tracking the mind during reading: The influence of past, present, and future words on fixation durations.",
+    "type": "article-journal",
+    "volume": "135"
+  },
+  {
+    "DOI": "10.3389/fpsyg.2015.01432",
+    "URL": "https://doi.org/10.3389/fpsyg.2015.01432",
+    "author": [
+      {
+        "family": "Laubrock",
+        "given": "Jochen"
+      },
+      {
+        "family": "Kliegl",
+        "given": "Reinhold"
+      }
+    ],
+    "container-title": "Frontiers in Psychology",
+    "id": "sl918_psc2",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "page": "1432",
+    "title": "The eye-voice span during reading aloud",
+    "type": "article-journal",
+    "volume": "6"
+  },
+  {
+    "DOI": "10.3758/s13428-024-02517-x",
+    "URL": "https://doi.org/10.3758/s13428-024-02517-x",
+    "author": [
+      {
+        "family": "Tekbudak",
+        "given": "Zohre Soleymani"
+      },
+      {
+        "family": "Purmohammad",
+        "given": "Mehdi"
+      },
+      {
+        "family": "Özkan",
+        "given": "Ayşegül"
+      },
+      {
+        "family": "Acartürk",
+        "given": "Cengiz"
+      }
+    ],
+    "container-title": "Behavior Research Methods",
+    "id": "sl918_psr",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "title": "The PSR corpus: A Persian sentence reading corpus of eye movements",
+    "type": "article-journal",
+    "volume": "57"
+  },
+  {
+    "DOI": "10.1007/s10579-023-09684-x",
+    "URL": "https://doi.org/10.1007/s10579-023-09684-x",
+    "author": [
+      {
+        "family": "Frank",
+        "given": "Stefan L."
+      },
+      {
+        "family": "Aumeistere",
+        "given": "Anna"
+      }
+    ],
+    "container-title": "Language Resources and Evaluation",
+    "id": "sl918_raccoons",
+    "issue": "2",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "page": "641-657",
+    "title": "An eye-tracking-with-EEG coregistration corpus of narrative sentences",
+    "type": "article-journal",
+    "volume": "58"
+  },
+  {
+    "DOI": "10.1007/s10579-022-09609-0",
+    "URL": "https://doi.org/10.1007/s10579-022-09609-0",
+    "author": [
+      {
+        "family": "Leal",
+        "given": "Sidney Evaldo"
+      },
+      {
+        "family": "Lukasova",
+        "given": "Katerina"
+      },
+      {
+        "family": "Carthery-Goulart",
+        "given": "Maria Teresa"
+      },
+      {
+        "family": "Aluísio",
+        "given": "Sandra Maria"
+      }
+    ],
+    "container-title": "Language Resources and Evaluation",
+    "id": "sl918_rastros",
+    "issue": "4",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "page": "1333-1372",
+    "title": "RastrOS Project: Natural Language Processing contributions to the development of an eye-tracking corpus with predictability norms for Brazilian Portuguese",
+    "type": "article-journal",
+    "volume": "56"
+  },
+  {
+    "DOI": "10.18112/OPENNEURO.DS003974.V3.0.0",
+    "URL": "https://openneuro.org/datasets/ds003974/versions/3.0.0",
+    "author": [
+      {
+        "family": "Li",
+        "given": "Ping"
+      },
+      {
+        "family": "Hsu",
+        "given": "Chun-Ting"
+      },
+      {
+        "family": "Schloss",
+        "given": "Ben"
+      },
+      {
+        "family": "Yu",
+        "given": "Anya"
+      },
+      {
+        "family": "Ma",
+        "given": "Lindsey"
+      },
+      {
+        "family": "Scotto",
+        "given": "Marissa"
+      },
+      {
+        "family": "Seyfried",
+        "given": "Friederike"
+      },
+      {
+        "family": "Gu",
+        "given": "Chanyuan"
+      }
+    ],
+    "id": "li2022readingbrainl1",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "publisher": "OpenNeuro",
+    "title": "The Reading Brain Project L1 Adults",
+    "type": "dataset"
+  },
+  {
+    "DOI": "10.18112/OPENNEURO.DS003872.V1.0.0",
+    "URL": "https://openneuro.org/datasets/ds003872/versions/1.0.0",
+    "author": [
+      {
+        "family": "Li",
+        "given": "Ping"
+      },
+      {
+        "family": "Hsu",
+        "given": "Chun-Ting"
+      },
+      {
+        "family": "Schloss",
+        "given": "Ben"
+      },
+      {
+        "family": "Yu",
+        "given": "Anya"
+      },
+      {
+        "family": "Ma",
+        "given": "Lindsey"
+      },
+      {
+        "family": "Scotto",
+        "given": "Marissa"
+      },
+      {
+        "family": "Seyfried",
+        "given": "Friederike"
+      },
+      {
+        "family": "Gu",
+        "given": "Chanyuan"
+      }
+    ],
+    "id": "li2021readingbrainl2",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "publisher": "OpenNeuro",
+    "title": "The Reading Brain Project L2 Adults",
+    "type": "dataset"
+  },
+  {
+    "DOI": "10.3758/s13428-018-1051-6",
+    "URL": "https://doi.org/10.3758/s13428-018-1051-6",
+    "author": [
+      {
+        "family": "Laurinavichyute",
+        "given": "Anna K."
+      },
+      {
+        "family": "Sekerina",
+        "given": "Irina A."
+      },
+      {
+        "family": "Alexeeva",
+        "given": "Svetlana"
+      },
+      {
+        "family": "Bagdasaryan",
+        "given": "Kristine"
+      },
+      {
+        "family": "Kliegl",
+        "given": "Reinhold"
+      }
+    ],
+    "container-title": "Behavior Research Methods",
+    "id": "sl918_rsc",
+    "issue": "3",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "page": "1161-1178",
+    "title": "Russian Sentence Corpus: Benchmark measures of eye movements in reading in Russian",
+    "type": "article-journal",
+    "volume": "51"
+  },
+  {
+    "DOI": "10.1145/3379156.3391335",
+    "URL": "http://dx.doi.org/10.1145/3379156.3391335",
+    "author": [
+      {
+        "family": "Ahn",
+        "given": "Seoyoung"
+      },
+      {
+        "family": "Kelton",
+        "given": "Conor"
+      },
+      {
+        "family": "Balasubramanian",
+        "given": "Aruna"
+      },
+      {
+        "family": "Zelinsky",
+        "given": "Greg"
+      }
+    ],
+    "collection-title": "ETRA ’20",
+    "container-title": "ACM symposium on eye tracking research and applications",
+    "id": "ahn2020sbsat",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "page": "1-5",
+    "publisher": "ACM",
+    "title": "Towards predicting reading comprehension from gaze behavior",
+    "type": "paper-conference"
+  },
+  {
+    "URL": "https://osf.io/a79ep/",
+    "author": [
+      {
+        "family": "Wu",
+        "given": "Shi Hui"
+      },
+      {
+        "family": "Warrington",
+        "given": "Kayleigh L."
+      },
+      {
+        "family": "White",
+        "given": "Sarah J."
+      }
+    ],
+    "id": "hera_source_a79ep",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "note": "Dataset deposit.",
+    "publisher": "Open Science Framework",
+    "title": "Lexical processing during skim-reading: Evidence from eye-movements and computational modelling",
+    "title-short": "Lexical processing during skim-reading",
+    "type": "dataset"
+  },
+  {
+    "DOI": "10.1002/rrq.70024",
+    "author": [
+      {
+        "family": "Wegener",
+        "given": "Signy"
+      },
+      {
+        "family": "Castles",
+        "given": "Anne"
+      },
+      {
+        "family": "Beyersmann",
+        "given": "Elisabeth"
+      },
+      {
+        "family": "Nation",
+        "given": "Kate"
+      },
+      {
+        "family": "Wang",
+        "given": "Hua‐Chen"
+      },
+      {
+        "family": "Reichle",
+        "given": "Erik D."
+      }
+    ],
+    "container-title": "Reading Research Quarterly",
+    "id": "hera_source_spacing",
+    "issue": "3",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "page": "e70024",
+    "title": "Eye tracking and simulating the spacing effect during orthographic learning",
+    "type": "article-journal",
+    "volume": "60"
+  },
+  {
+    "DOI": "10.1080/10888438.2025.2612649",
+    "author": [
+      {
+        "family": "Schwalm",
+        "given": "Laura"
+      },
+      {
+        "family": "Radach",
+        "given": "Ralph"
+      },
+      {
+        "family": "Kuperman",
+        "given": "Victor"
+      }
+    ],
+    "container-title": "Scientific Studies of Reading",
+    "id": "hera_source_speed_accuracy",
+    "issue": "4",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "page": "327-350",
+    "title": "Testing the speed-accuracy trade-off in reading: Effects of reading speed on comprehension and eye movements",
+    "title-short": "Testing the speed-accuracy trade-off in reading",
+    "type": "article-journal",
+    "volume": "30"
+  },
+  {
+    "DOI": "10.1038/s41597-025-05304-1",
+    "author": [
+      {
+        "family": "Juřík",
+        "given": "Vojtěch"
+      },
+      {
+        "family": "Juhaňák",
+        "given": "Libor"
+      },
+      {
+        "family": "Ružičková",
+        "given": "Alexandra"
+      },
+      {
+        "family": "Dostálová",
+        "given": "Nicol"
+      },
+      {
+        "family": "Juříková",
+        "given": "Zuzana"
+      }
+    ],
+    "container-title": "Scientific Data",
+    "id": "hera_source_srl",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "page": "967",
+    "title": "Experimental dataset on eye-tracking activity during self-regulated learning",
+    "type": "article-journal",
+    "volume": "12"
+  },
+  {
+    "DOI": "10.1016/j.rmal.2024.100123",
+    "ISSN": "2772-7661",
+    "URL": "http://dx.doi.org/10.1016/j.rmal.2024.100123",
+    "author": [
+      {
+        "family": "Nahatame",
+        "given": "Shingo"
+      },
+      {
+        "family": "Ogiso",
+        "given": "Tomoko"
+      },
+      {
+        "family": "Kimura",
+        "given": "Yukino"
+      },
+      {
+        "family": "Ushiro",
+        "given": "Yuji"
+      }
+    ],
+    "container-title": "Research Methods in Applied Linguistics",
+    "id": "nahatame2024teco",
+    "issue": "2",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          8
+        ]
+      ]
+    },
+    "page": "100123",
+    "publisher": "Elsevier BV",
+    "title": "TECO: An eye-tracking corpus of Japanese L2 English learners’ text reading",
+    "title-short": "TECO",
+    "type": "article-journal",
+    "volume": "3"
+  },
+  {
+    "DOI": "10.1038/s41562-026-02534-0",
+    "author": [
+      {
+        "family": "Bai",
+        "given": "Yunpeng"
+      },
+      {
+        "family": "Jin",
+        "given": "Xiaofu"
+      },
+      {
+        "family": "Zhao",
+        "given": "Shengdong"
+      },
+      {
+        "family": "Oulasvirta",
+        "given": "Antti"
+      }
+    ],
+    "container-title": "Nature Human Behaviour",
+    "id": "hera_source_time_pressure",
+    "issue": "10",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "page": "2029-2045",
+    "title": "Hierarchical resource rationality explains human reading behaviour",
+    "type": "article-journal",
+    "volume": "10"
+  },
+  {
+    "DOI": "10.7554/elife.87197",
+    "author": [
+      {
+        "family": "Zou",
+        "given": "Jiajie"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yuran"
+      },
+      {
+        "family": "Li",
+        "given": "Jialu"
+      },
+      {
+        "family": "Tian",
+        "given": "Xing"
+      },
+      {
+        "family": "Ding",
+        "given": "Nai"
+      }
+    ],
+    "container-title": "eLife",
+    "id": "hera_source_toa_1",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "page": "RP87197",
+    "title": "Human attention during goal-directed reading comprehension relies on task optimization",
+    "type": "article-journal",
+    "volume": "12"
+  },
+  {
+    "DOI": "10.7554/elife.87197",
+    "author": [
+      {
+        "family": "Zou",
+        "given": "Jiajie"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yuran"
+      },
+      {
+        "family": "Li",
+        "given": "Jialu"
+      },
+      {
+        "family": "Tian",
+        "given": "Xing"
+      },
+      {
+        "family": "Ding",
+        "given": "Nai"
+      }
+    ],
+    "container-title": "eLife",
+    "id": "hera_source_toa_2",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "page": "RP87197",
+    "title": "Human attention during goal-directed reading comprehension relies on task optimization",
+    "type": "article-journal",
+    "volume": "12"
+  },
+  {
+    "DOI": "10.7554/elife.87197",
+    "author": [
+      {
+        "family": "Zou",
+        "given": "Jiajie"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yuran"
+      },
+      {
+        "family": "Li",
+        "given": "Jialu"
+      },
+      {
+        "family": "Tian",
+        "given": "Xing"
+      },
+      {
+        "family": "Ding",
+        "given": "Nai"
+      }
+    ],
+    "container-title": "eLife",
+    "id": "hera_source_toa_3",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "page": "RP87197",
+    "title": "Human attention during goal-directed reading comprehension relies on task optimization",
+    "type": "article-journal",
+    "volume": "12"
+  },
+  {
+    "DOI": "10.7554/elife.87197",
+    "author": [
+      {
+        "family": "Zou",
+        "given": "Jiajie"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yuran"
+      },
+      {
+        "family": "Li",
+        "given": "Jialu"
+      },
+      {
+        "family": "Tian",
+        "given": "Xing"
+      },
+      {
+        "family": "Ding",
+        "given": "Nai"
+      }
+    ],
+    "container-title": "eLife",
+    "id": "hera_source_toa_4",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "page": "RP87197",
+    "title": "Human attention during goal-directed reading comprehension relies on task optimization",
+    "type": "article-journal",
+    "volume": "12"
+  },
+  {
+    "DOI": "10.3758/s13428-023-02120-6",
+    "URL": "https://doi.org/10.3758/s13428-023-02120-6",
+    "author": [
+      {
+        "family": "Acartürk",
+        "given": "Cengiz"
+      },
+      {
+        "family": "Özkan",
+        "given": "Ayşegül"
+      },
+      {
+        "family": "Pekçetin",
+        "given": "Tuğçe Nur"
+      },
+      {
+        "family": "Ormanoğlu",
+        "given": "Zuhal"
+      },
+      {
+        "family": "Kırkıcı",
+        "given": "Bilal"
+      }
+    ],
+    "container-title": "Behavior Research Methods",
+    "id": "sl918_turead",
+    "issue": "3",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "page": "1793-1816",
+    "title": "TURead: An eye movement dataset of Turkish reading",
+    "type": "article-journal",
+    "volume": "56"
+  },
+  {
+    "URL": "https://osf.io/d5aj6/",
+    "author": [
+      {
+        "family": "Acartürk",
+        "given": "Cengiz"
+      },
+      {
+        "family": "Özer",
+        "given": "Esmehan"
+      }
+    ],
+    "id": "hera_source_turead_adhd",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "note": "Author-attributed dataset record. Year is repository creation year; an associated peer-reviewed publication has not been verified. Metadata verified through the OSF node and bibliographic-contributor APIs on 10 November 2026.",
+    "publisher": "Open Science Framework",
+    "title": "TuREAD-Neuro-ADHD: The inaugural eye-tracking corpus of Turkish reading in attention-deficit/hyperactivity disorder",
+    "title-short": "TuREAD-Neuro-ADHD",
+    "type": "dataset"
+  },
+  {
+    "DOI": "10.1111/lang.70017",
+    "author": [
+      {
+        "family": "Tuzcu",
+        "given": "Ayşen"
+      },
+      {
+        "family": "Loewen",
+        "given": "Shawn"
+      }
+    ],
+    "container-title": "Language Learning",
+    "id": "hera_source_tuzcu",
+    "issue": "3",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "page": "913-950",
+    "title": "Bimodal input in processing and learning of novel vocabulary during reading: An eye‐tracking study",
+    "title-short": "Bimodal input in processing and learning of novel vocabulary during reading",
+    "type": "article-journal",
+    "volume": "76"
+  },
+  {
+    "DOI": "10.3758/s13428-012-0313-y",
+    "ISSN": "1554-3528",
+    "URL": "http://dx.doi.org/10.3758/s13428-012-0313-y",
+    "author": [
+      {
+        "family": "Frank",
+        "given": "Stefan L."
+      },
+      {
+        "family": "Fernandez Monsalve",
+        "given": "Irene"
+      },
+      {
+        "family": "Thompson",
+        "given": "Robin L."
+      },
+      {
+        "family": "Vigliocco",
+        "given": "Gabriella"
+      }
+    ],
+    "container-title": "Behavior Research Methods",
+    "id": "frank2013ucl",
+    "issue": "4",
+    "issued": {
+      "date-parts": [
+        [
+          2013,
+          2
+        ]
+      ]
+    },
+    "page": "1182-1190",
+    "publisher": "Springer Science and Business Media LLC",
+    "title": "Reading time data for evaluating broad-coverage models of English sentence processing",
+    "type": "article-journal",
+    "volume": "45"
+  },
+  {
+    "DOI": "10.1038/s41597-025-04628-2",
+    "ISSN": "2052-4463",
+    "URL": "http://dx.doi.org/10.1038/s41597-025-04628-2",
+    "author": [
+      {
+        "family": "Wang",
+        "given": "Tao"
+      },
+      {
+        "family": "Wang",
+        "given": "Yue"
+      },
+      {
+        "family": "Hu",
+        "given": "Haibo"
+      },
+      {
+        "family": "Wang",
+        "given": "Xing"
+      },
+      {
+        "family": "Chen",
+        "given": "Shengdong"
+      },
+      {
+        "family": "Yang",
+        "given": "Yiming"
+      }
+    ],
+    "container-title": "Scientific Data",
+    "id": "wang2025codeswitching",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          2
+        ]
+      ]
+    },
+    "page": "332",
+    "publisher": "Springer Science and Business Media LLC",
+    "title": "An eye-movement database of bilingual language control for Chinese-English bilinguals",
+    "type": "article-journal",
+    "volume": "12"
+  },
+  {
+    "DOI": "10.1038/s41597-026-06989-8",
+    "author": [
+      {
+        "family": "Pan",
+        "given": "Jinger"
+      },
+      {
+        "family": "Xi",
+        "given": "Yue"
+      },
+      {
+        "family": "Tan",
+        "given": "Dixiao"
+      },
+      {
+        "family": "Bao",
+        "given": "Yaqian Borogjoon"
+      },
+      {
+        "family": "Kuperman",
+        "given": "Victor"
+      },
+      {
+        "family": "Yan",
+        "given": "Ming"
+      }
+    ],
+    "container-title": "Scientific Data",
+    "id": "hera_source_jyn8s",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "page": "628",
+    "title": "The corpus of bidirectional reading of traditional Chinese text: An extension of the Multilingual Eye-Movement Corpus",
+    "title-short": "The corpus of bidirectional reading of traditional Chinese text",
+    "type": "article-journal",
+    "volume": "13"
+  },
+  {
+    "DOI": "10.1038/sdata.2018.291",
+    "URL": "https://doi.org/10.1038/sdata.2018.291",
+    "author": [
+      {
+        "family": "Hollenstein",
+        "given": "Nora"
+      },
+      {
+        "family": "Rotsztejn",
+        "given": "Jonathan"
+      },
+      {
+        "family": "Troendle",
+        "given": "Marius"
+      },
+      {
+        "family": "Pedroni",
+        "given": "Andreas"
+      },
+      {
+        "family": "Zhang",
+        "given": "Ce"
+      },
+      {
+        "family": "Langer",
+        "given": "Nicolas"
+      }
+    ],
+    "container-title": "Scientific Data",
+    "id": "sl918_zuco_1",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "title": "ZuCo, a simultaneous EEG and eye-tracking resource for natural sentence reading",
+    "type": "article-journal",
+    "volume": "5"
+  },
+  {
+    "ISBN": "979-10-95546-34-4",
+    "URL": "https://aclanthology.org/2020.lrec-1.18/",
+    "author": [
+      {
+        "family": "Hollenstein",
+        "given": "Nora"
+      },
+      {
+        "family": "Troendle",
+        "given": "Marius"
+      },
+      {
+        "family": "Zhang",
+        "given": "Ce"
+      },
+      {
+        "family": "Langer",
+        "given": "Nicolas"
+      }
+    ],
+    "container-title": "Proceedings of the twelfth language resources and evaluation conference",
+    "editor": [
+      {
+        "family": "Calzolari",
+        "given": "Nicoletta"
+      },
+      {
+        "family": "Béchet",
+        "given": "Frédéric"
+      },
+      {
+        "family": "Blache",
+        "given": "Philippe"
+      },
+      {
+        "family": "Choukri",
+        "given": "Khalid"
+      },
+      {
+        "family": "Cieri",
+        "given": "Christopher"
+      },
+      {
+        "family": "Declerck",
+        "given": "Thierry"
+      },
+      {
+        "family": "Goggi",
+        "given": "Sara"
+      },
+      {
+        "family": "Isahara",
+        "given": "Hitoshi"
+      },
+      {
+        "family": "Maegaard",
+        "given": "Bente"
+      },
+      {
+        "family": "Mariani",
+        "given": "Joseph"
+      },
+      {
+        "family": "Mazo",
+        "given": "Hélène"
+      },
+      {
+        "family": "Moreno",
+        "given": "Asuncion"
+      },
+      {
+        "family": "Odijk",
+        "given": "Jan"
+      },
+      {
+        "family": "Piperidis",
+        "given": "Stelios"
+      }
+    ],
+    "id": "sl918_zuco2",
+    "issued": {
+      "date-parts": [
+        [
+          2020,
+          5
+        ]
+      ]
+    },
+    "page": "138-146",
+    "publisher": "European Language Resources Association",
+    "publisher-place": "Marseille, France",
+    "title": "ZuCo 2.0: A dataset of physiological recordings during natural reading and annotation",
+    "title-short": "ZuCo 2.0",
+    "type": "paper-conference"
+  }
+]

@@ -1,0 +1,64 @@
+{
+  "retrieved_utc": "2026-11-13T10:30:19.358606+00:00",
+  "records": [
+    {
+      "file": "wordfreq-3.1.1-NOTICE.md",
+      "source_url": "https://raw.githubusercontent.com/rspeer/wordfreq/355ef19cfa40e8a691966c5224ee50b4f096f8fe/NOTICE.md",
+      "sha256": "e2d8048d1fcb164b63de27f200b5436c4fb408d4958dca92dffc852ee0cef871",
+      "bytes": 2830,
+      "upstream_commit": "355ef19cfa40e8a691966c5224ee50b4f096f8fe",
+      "resource": "wordfreq",
+      "version": "3.1.1"
+    },
+    {
+      "file": "wordfreq-3.1.1-LICENSE.txt",
+      "source_url": "https://raw.githubusercontent.com/rspeer/wordfreq/355ef19cfa40e8a691966c5224ee50b4f096f8fe/LICENSE.txt",
+      "sha256": "262b51ebd3e7e29d3e5b82cb1fceefcf0a0db5627f119d4ad85157adfb6e16fe",
+      "bytes": 552,
+      "upstream_commit": "355ef19cfa40e8a691966c5224ee50b4f096f8fe",
+      "resource": "wordfreq",
+      "version": "3.1.1"
+    },
+    {
+      "file": "cmudict-1.1.3-cmudict-data-LICENSE",
+      "source_url": "https://files.pythonhosted.org/packages/fe/1c/580ae2d5b3eef081305b4b8bd89f7e7945c4d6351c10069ecd2590da1310/cmudict-1.1.3-py3-none-any.whl",
+      "sha256": "bd4ce8e44170a5f9f481310ca85c51de3c4f851a65e679b40e603b143bd3542a",
+      "bytes": 1754,
+      "resource": "cmudict",
+      "version": "1.1.3",
+      "archive_member": "cmudict/data/LICENSE",
+      "archive_sha256": "e4d421341bf9fa774bcded8e7d6c5d73a1bf8f88edbe129207713850abac4995"
+    },
+    {
+      "file": "cmudict-1.1.3-cmudict-1.1.3.dist-info-licenses-LICENSE",
+      "source_url": "https://files.pythonhosted.org/packages/fe/1c/580ae2d5b3eef081305b4b8bd89f7e7945c4d6351c10069ecd2590da1310/cmudict-1.1.3-py3-none-any.whl",
+      "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+      "bytes": 35147,
+      "resource": "cmudict",
+      "version": "1.1.3",
+      "archive_member": "cmudict-1.1.3.dist-info/licenses/LICENSE",
+      "archive_sha256": "e4d421341bf9fa774bcded8e7d6c5d73a1bf8f88edbe129207713850abac4995"
+    },
+    {
+      "resource": "cmudict",
+      "version": "1.1.3",
+      "source_url": "https://files.pythonhosted.org/packages/fe/1c/580ae2d5b3eef081305b4b8bd89f7e7945c4d6351c10069ecd2590da1310/cmudict-1.1.3-py3-none-any.whl",
+      "archive_member": "cmudict/data/cmudict.dict",
+      "archive_sha256": "e4d421341bf9fa774bcded8e7d6c5d73a1bf8f88edbe129207713850abac4995",
+      "dictionary_sha256": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22",
+      "hera_dictionary_sha256": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22",
+      "hera_dictionary_hash_matches": true,
+      "dictionary_copied_into_release_evidence": false
+    },
+    {
+      "file": "wordfreq-3.1.1-README.md",
+      "source_url": "https://raw.githubusercontent.com/rspeer/wordfreq/355ef19cfa40e8a691966c5224ee50b4f096f8fe/README.md",
+      "sha256": "f10dea4b82f84be023c3a4beeb872480513e1b28523331e9eec8f50dba460a99",
+      "bytes": 26603,
+      "upstream_commit": "355ef19cfa40e8a691966c5224ee50b4f096f8fe",
+      "resource": "wordfreq",
+      "version": "3.1.1",
+      "purpose": "Upstream citations referenced by NOTICE"
+    }
+  ]
+}
